@@ -1,6 +1,6 @@
 Tulipora - Privacy Policy
 
-Last updated: 26 November 2026
+Last updated: 29 November 2026
 
 Tulipora is a mobile logic puzzle game made by CodingTech Studio, Başakşehir / İstanbul, Türkiye ("we").
 Contact: codingtechstudio@gmail.com
@@ -26,6 +26,8 @@ The game shows ads through Google AdMob: videos you choose to watch for a reward
 
 In the European Economic Area, the United Kingdom and Switzerland, a consent form from Google asks for your choice before any ad is requested. Elsewhere the game asks with its own window ("Allow" / "Don't allow"). Without your consent to personalised ads, only non-personalised ads are requested. You can reopen your choice at any time under Settings > Privacy > Options. You can also reset or delete the advertising identifier in your device settings.
 
+On iPhone and iPad, Google can read your device's advertising identifier (IDFA) only if you allow it in Apple's own permission window ("Allow Tracking"). The game never shows that window when it starts. It shows it only as part of your choice for personalised ads: right after you tap "Allow" in the game's own privacy window (also later from Settings > Privacy > Options), or, where Google's consent form is shown (the European Economic Area, the United Kingdom and Switzerland), after you agree to personalised ads in that form, once you have solved a puzzle and are back on the home screen. Personalised ads are requested only if you said yes in the game or in Google's form and also allowed tracking in Apple's window; otherwise the game requests only non-personalised ads and works the same. You can take back or give the permission at any time in your device's Settings > Privacy & Security > Tracking, where you can also turn off "Allow Apps to Request to Track". On iPhone and iPad the play statistics are never used for advertising.
+
 "Remove ads" in the shop turns off the ads between puzzles and the banner; videos for rewards stay available if you want them.
 
 How Google uses data from apps that use its services: https://policies.google.com/technologies/partner-sites
@@ -33,14 +35,14 @@ How Google uses data from apps that use its services: https://policies.google.co
 
 4. Purchases
 
-If you buy something in the shop, the payment is handled entirely by Google Play (or the App Store). We never see your card or payment details. The game only learns from the store which product was bought and keeps the transaction identifier on your device so that a product is delivered once. "Restore purchases" in the shop asks the store again which one-time products your store account owns.
+If you buy something in the shop, the payment is handled entirely by the store the game was installed from: Google Play on Android, Apple's App Store on iPhone and iPad, each in its own window and under its own privacy policy. We never see your card or payment details. The game only learns from the store which product was bought and keeps the transaction identifier on your device so that a product is delivered once. "Restore purchases" in the shop asks the store again which one-time products your store account owns (on iPhone and iPad: the starter pack and "Remove ads" bought with your Apple Account).
 
 
 5. Who receives data
 
-Google Ireland Limited / Google LLC, as the provider of Firebase, AdMob and Google Play billing. Google may process data on servers outside your country, including the United States; it relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. We do not sell your data and we share it with no one else.
+Google Ireland Limited / Google LLC, as the provider of Firebase, AdMob and Google Play billing. On iPhone and iPad, purchases and the rating window are handled by Apple (the App Store) under Apple's own privacy policy; the game sends Apple nothing beyond what the App Store needs to complete a purchase you start. Google may process data on servers outside your country, including the United States; it relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. We do not sell your data and we share it with no one else.
 
-Rating window and our other games: the game may ask Google Play to show its own rating window, and Settings lists our other games with a link to their Google Play pages. Tapping a link opens Google Play. We send no data for either; the link only tells Google Play which of our games it was opened from. What you do in Google Play is covered by Google's privacy policy.
+Rating window and our other games: the game may ask the store it was installed from (Google Play or the App Store) to show the store's own rating window. On Android, Settings lists our other games with a link to their Google Play pages; on iPhone and iPad the list shows only our games that are on the App Store, with a link to their App Store pages, and it is not shown while there are none. Tapping a link opens the store. We send no data for either; on Android the link only tells Google Play which of our games it was opened from. What you do in the store is covered by the privacy policy of Google or Apple.
 
 
 6. How long data is kept
@@ -50,12 +52,12 @@ Data on your device: until you delete the game or its data. Play statistics: at 
 
 7. Your rights
 
-Depending on where you live (for example under the GDPR, the UK GDPR or the Turkish Law No. 6698, KVKK), you have the right to ask what data is held about you, to have it corrected or deleted, to object to or restrict its use, to withdraw your consent at any time, and to complain to your data protection authority. We hold no account or name on our side: play statistics and crash reports are tied only to random identifiers that we cannot link to you. You can switch play statistics off in Settings, change your ad choice in the game and reset your advertising identifier, and you can write to codingtechstudio@gmail.com with any question. We answer within 30 days.
+Depending on where you live (for example under the GDPR, the UK GDPR or the Turkish Law No. 6698, KVKK), you have the right to ask what data is held about you, to have it corrected or deleted, to object to or restrict its use, to withdraw your consent at any time, and to complain to your data protection authority. We hold no account or name on our side: play statistics and crash reports are tied only to random identifiers that we cannot link to you. You can switch play statistics off in Settings, change your ad choice in the game and reset your advertising identifier, and you can write to codingtechstudio@gmail.com with any question. On iPhone and iPad: deleting the app (touch and hold its icon > Remove App > Delete App) deletes your progress and settings on the device; Settings > Privacy & Security > Tracking takes back the tracking permission, and with it the advertising identifier is no longer available to the game's ads. We answer within 30 days.
 
 
 8. Permissions
 
-Internet access and network state (ads, purchases, crash reports and play statistics), the advertising identifier (ads), billing (purchases through Google Play), vibration (short feedback pulses you can switch off in Settings), and wake lock, foreground service and install referrer, which the Google libraries use to send their data reliably.
+Internet access and network state (ads, purchases, crash reports and play statistics), the advertising identifier (ads), billing (purchases through Google Play), vibration (short feedback pulses you can switch off in Settings), and wake lock, foreground service and install referrer, which the Google libraries use to send their data reliably. These are Android permissions. On iPhone and iPad the game asks for no permission when it starts; the only permission it may ask for is Apple's tracking permission, as described in section 3. Vibration on iPhone needs no permission. The game uses no camera, microphone, photos, location, contacts or notifications.
 
 
 9. Changes
@@ -68,7 +70,7 @@ If this policy changes, the date at the top changes and the new text is publishe
 
 Tulipora - Gizlilik Politikası
 
-Son güncelleme: 26 Kasım 2026
+Son güncelleme: 29 Kasım 2026
 
 Tulipora, CodingTech Studio (Başakşehir / İstanbul, Türkiye) tarafından yapılan bir mobil mantık bulmacası oyunudur ("biz").
 İletişim: codingtechstudio@gmail.com
@@ -94,6 +96,8 @@ Oyun, Google AdMob aracılığıyla reklam gösterir: ödül karşılığında (
 
 Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de, herhangi bir reklam istenmeden önce Google'ın rıza formu seçiminizi sorar. Diğer yerlerde oyun kendi penceresiyle sorar ("İzin ver" / "İzin verme"). Kişiselleştirilmiş reklamlara rızanız yoksa yalnızca kişiselleştirilmemiş reklam istenir. Seçiminizi istediğiniz zaman Ayarlar > Gizlilik > Seçenekler bölümünden yeniden açabilirsiniz. Reklam kimliğini cihaz ayarlarınızdan sıfırlayabilir veya silebilirsiniz.
 
+iPhone ve iPad'de Google, cihazınızın reklam kimliğini (IDFA) yalnızca Apple'ın kendi izin penceresinde ("İzlemeye İzin Ver") izin verirseniz okuyabilir. Oyun bu pencereyi açılırken hiçbir zaman göstermez. Yalnızca kişiselleştirilmiş reklam seçiminizin parçası olarak gösterir: oyunun kendi gizlilik penceresinde "İzin ver"e dokunduğunuz anda (sonradan Ayarlar > Gizlilik > Seçenekler'den de) ya da Google'ın onay formunun gösterildiği yerlerde (Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre) o formda kişiselleştirilmiş reklamı kabul ettikten sonra, bir bulmaca çözüp ana ekrana döndüğünüzde. Kişiselleştirilmiş reklam yalnızca oyunda ya da Google'ın formunda evet dediyseniz ve Apple'ın penceresinde de izlemeye izin verdiyseniz istenir; aksi halde oyun yalnızca kişiselleştirilmemiş reklam ister ve aynı şekilde çalışır. İzni dilediğiniz zaman cihazınızın Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden geri alabilir ya da verebilirsiniz; orada "Uygulamaların İzleme İsteğine İzin Ver"i de kapatabilirsiniz. iPhone ve iPad'de oyun istatistikleri hiçbir zaman reklam için kullanılmaz.
+
 Mağazadaki "Reklamları kaldır", bulmacalar arasındaki reklamları ve banner'ı kapatır; ödüllü videolar isterseniz kullanılabilir kalır.
 
 Google'ın, hizmetlerini kullanan uygulamalardan gelen verileri nasıl kullandığı: https://policies.google.com/technologies/partner-sites
@@ -101,14 +105,14 @@ Google'ın, hizmetlerini kullanan uygulamalardan gelen verileri nasıl kullandı
 
 4. Satın almalar
 
-Mağazadan bir şey satın alırsanız ödeme tamamen Google Play (veya App Store) tarafından yapılır. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Oyun mağazadan yalnızca hangi ürünün alındığını öğrenir ve bir ürünün bir kez teslim edilmesi için işlem kimliğini cihazınızda saklar. Mağazadaki "Satın alımları geri yükle", mağaza hesabınızın sahip olduğu tek seferlik ürünleri mağazaya yeniden sorar.
+Mağazadan bir şey satın alırsanız ödemeyi tamamen oyunun yüklendiği mağaza yapar: Android'de Google Play, iPhone ve iPad'de Apple'ın App Store'u; her biri kendi penceresinde ve kendi gizlilik politikasına göre. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Oyun mağazadan yalnızca hangi ürünün alındığını öğrenir ve bir ürünün bir kez teslim edilmesi için işlem kimliğini cihazınızda saklar. Mağazadaki "Satın alımları geri yükle", mağaza hesabınızın sahip olduğu tek seferlik ürünleri mağazaya yeniden sorar (iPhone ve iPad'de: Apple Hesabınızla alınan başlangıç paketi ve "Reklamları kaldır").
 
 
 5. Verileri kimler alır
 
-Firebase'in, AdMob'un ve Google Play faturalandırmasının sağlayıcısı olarak Google Ireland Limited / Google LLC. Google verileri, Amerika Birleşik Devletleri dahil ülkeniz dışındaki sunucularda işleyebilir; bunun için AB-ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine dayanır. Verilerinizi satmayız ve başka kimseyle paylaşmayız.
+Firebase'in, AdMob'un ve Google Play faturalandırmasının sağlayıcısı olarak Google Ireland Limited / Google LLC. iPhone ve iPad'de satın almaları ve puanlama penceresini Apple (App Store) kendi gizlilik politikasına göre yürütür; oyun Apple'a, sizin başlattığınız bir satın almayı App Store'un tamamlaması için gerekenden başka bir şey göndermez. Google verileri, Amerika Birleşik Devletleri dahil ülkeniz dışındaki sunucularda işleyebilir; bunun için AB-ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine dayanır. Verilerinizi satmayız ve başka kimseyle paylaşmayız.
 
-Puanlama penceresi ve diğer oyunlarımız: Oyun, Google Play'den kendi puanlama penceresini göstermesini isteyebilir; Ayarlar'da da diğer oyunlarımız, Google Play sayfalarına giden bir bağlantıyla listelenir. Bağlantıya dokunmak Google Play'i açar. İkisi için de bizden veri gitmez; bağlantı Google Play'e yalnızca hangi oyunumuzdan açıldığını söyler. Google Play'de yaptıklarınız Google'ın gizlilik politikasına tabidir.
+Puanlama penceresi ve diğer oyunlarımız: Oyun, yüklendiği mağazadan (Google Play ya da App Store) mağazanın kendi puanlama penceresini göstermesini isteyebilir. Android'de Ayarlar'da diğer oyunlarımız, Google Play sayfalarına giden bir bağlantıyla listelenir; iPhone ve iPad'de liste yalnızca App Store'da bulunan oyunlarımızı, App Store sayfalarına giden bağlantıyla gösterir ve böyle bir oyun yokken gösterilmez. Bağlantıya dokunmak mağazayı açar. İkisi için de bizden veri gitmez; Android'de bağlantı Google Play'e yalnızca hangi oyunumuzdan açıldığını söyler. Mağazada yaptıklarınız Google'ın veya Apple'ın gizlilik politikasına tabidir.
 
 
 6. Saklama süresi
@@ -118,12 +122,12 @@ Cihazınızdaki veriler: oyunu veya verilerini silene kadar. Oyun istatistikleri
 
 7. Haklarınız
 
-Yaşadığınız yere göre (örneğin GDPR, Birleşik Krallık GDPR'ı veya 6698 sayılı Kişisel Verilerin Korunması Kanunu, KVKK) hakkınızda hangi verilerin tutulduğunu sorma, düzeltilmesini veya silinmesini isteme, işlenmesine itiraz etme veya kısıtlanmasını isteme, rızanızı istediğiniz zaman geri alma ve veri koruma kurumuna şikâyet etme haklarınız vardır. Bizim tarafımızda hesap veya ad tutulmaz: oyun istatistikleri ve çökme raporları yalnızca sizinle ilişkilendiremediğimiz rastgele kimliklere bağlıdır. Oyun istatistiklerini Ayarlar'dan kapatabilir, reklam seçiminizi oyunda değiştirebilir ve reklam kimliğinizi sıfırlayabilirsiniz. Her soru için codingtechstudio@gmail.com adresine yazabilirsiniz. 30 gün içinde yanıt veririz.
+Yaşadığınız yere göre (örneğin GDPR, Birleşik Krallık GDPR'ı veya 6698 sayılı Kişisel Verilerin Korunması Kanunu, KVKK) hakkınızda hangi verilerin tutulduğunu sorma, düzeltilmesini veya silinmesini isteme, işlenmesine itiraz etme veya kısıtlanmasını isteme, rızanızı istediğiniz zaman geri alma ve veri koruma kurumuna şikâyet etme haklarınız vardır. Bizim tarafımızda hesap veya ad tutulmaz: oyun istatistikleri ve çökme raporları yalnızca sizinle ilişkilendiremediğimiz rastgele kimliklere bağlıdır. Oyun istatistiklerini Ayarlar'dan kapatabilir, reklam seçiminizi oyunda değiştirebilir ve reklam kimliğinizi sıfırlayabilirsiniz. iPhone ve iPad'de: uygulamayı silmek (simgesine basılı tutun > Uygulamayı Kaldır > Uygulamayı Sil) cihazdaki ilerlemenizi ve ayarlarınızı siler; Ayarlar > Gizlilik ve Güvenlik > İzleme bölümü izleme iznini geri alır ve böylece reklam kimliği oyunun reklamlarına artık verilmez. Her soru için codingtechstudio@gmail.com adresine yazabilirsiniz. 30 gün içinde yanıt veririz.
 
 
 8. İzinler
 
-İnternet erişimi ve ağ durumu (reklamlar, satın almalar, çökme raporları ve oyun istatistikleri), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın almalar), titreşim (Ayarlar'dan kapatabileceğiniz kısa geri bildirim titreşimleri) ve Google kütüphanelerinin verilerini güvenle göndermek için kullandığı uyanık tutma, ön plan hizmeti ve yükleme kaynağı izinleri.
+İnternet erişimi ve ağ durumu (reklamlar, satın almalar, çökme raporları ve oyun istatistikleri), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın almalar), titreşim (Ayarlar'dan kapatabileceğiniz kısa geri bildirim titreşimleri) ve Google kütüphanelerinin verilerini güvenle göndermek için kullandığı uyanık tutma, ön plan hizmeti ve yükleme kaynağı izinleri. Bunlar Android izinleridir. iPhone ve iPad'de oyun açılırken hiçbir izin istemez; isteyebileceği tek izin, 3. bölümde anlatılan Apple izleme iznidir. iPhone'da titreşim için izin gerekmez. Oyun kamera, mikrofon, fotoğraflar, konum, kişiler veya bildirim kullanmaz.
 
 
 9. Değişiklikler
