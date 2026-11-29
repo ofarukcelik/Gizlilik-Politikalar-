@@ -1,6 +1,6 @@
 MERRY PIER - PRIVACY POLICY
 
-Last updated: 28 November 2026
+Last updated: 29 November 2026
 
 Merry Pier is a mobile game made by CodingTech Studio, Basaksehir / Istanbul, Türkiye ("we"). This policy says what data the game uses, why, and what you can do about it. The game is made for adults and is not directed to children.
 
@@ -13,6 +13,8 @@ Your progress (board, coins, park, settings) is saved only on your device. We ha
 
 a) Game analytics - only if you agree
 If you agree in the privacy window, Google Analytics for Firebase receives: an app-instance ID (a random ID for this installation), gameplay events (for example "order served", "zone finished"), and general device information (model, operating system, language, country). We use it to balance and improve the game. We do not send your name, e-mail, contacts, photos or precise location. If analytics is on and you buy something, the events include which product was bought (its name only: no price, no payment details). If you do not agree, analytics stays off.
+
+On Android phones and tablets outside the European Economic Area, the United Kingdom and Switzerland, and with the same permission, these play statistics are also used to measure how well our own advertising for Merry Pier works. For this, Google Analytics for Firebase is linked to our Google Ads account, so that Google Ads can count, for example, how many of the players who installed the game after seeing one of our ads went on to play it. Google may then associate the statistics with your device's advertising identifier. The statistics are never used to personalise the ads you see. The privacy window says this under the "Game analytics" switch. The statistics are not used this way on iPhone and iPad, and not in the European Economic Area, the United Kingdom and Switzerland. If you allowed game analytics before this was added, your statistics are not used this way: the game shows you the updated privacy window once, with the "Game analytics" switch off again, and nothing is sent unless you switch it on and save your choice there. To withdraw at any time: Settings (the gear) > Privacy options > Change my choice, and switch "Game analytics" off; both uses then stop.
 
 b) Crash reports
 If the game crashes, Firebase Crashlytics receives a crash report: what went wrong in the code, device model, operating system and app version, and an installation ID. We use it only to fix errors. Legal basis: our legitimate interest in a game that works.
@@ -29,7 +31,7 @@ e) Rating window and our other games
 The game may ask the store it was installed from (Google Play or the App Store) to show the store's own rating window. On Android, Settings lists our other games with a link to their Google Play pages; on iPhone and iPad the list appears only for games that are on the App Store, with a link to their App Store pages. Tapping a link opens the store. We send no data for either; on Android the link only tells Google Play which of our games it was opened from. What you do in the store is covered by the privacy policy of Google or Apple.
 
 f) Permissions
-Android: internet access (crash reports, analytics, ads), the advertising identifier (ads), billing (purchases through Google Play), and technical permissions that the Firebase and AdMob libraries add (network state, keeping the device awake while they send data, reading how the game was installed).
+Android: internet access (crash reports, analytics, ads), the advertising identifier (ads; and, as described under "Game analytics", measuring our own advertising), billing (purchases through Google Play), and technical permissions that the Firebase and AdMob libraries add (network state, keeping the device awake while they send data, reading how the game was installed).
 
 iPhone and iPad: the game asks for no permission when it starts. Apple's tracking permission is asked only as described under "Advertising". Purchases go through the App Store. The game uses no camera, microphone, photos, location, contacts or notifications.
 
@@ -40,7 +42,7 @@ iPhone and iPad: the game asks for no permission when it starts. Apple's trackin
 - You can reset or switch off your advertising ID in your device settings (Android), or take back the tracking permission under Settings > Privacy & Security > Tracking (iPhone and iPad).
 
 4. WHO RECEIVES DATA
-Google Ireland Limited / Google LLC, as the provider of Firebase and AdMob. Google's policy: https://policies.google.com/privacy . Data may be processed outside your country, including in the United States, under Google's standard contractual safeguards. We do not sell personal data.
+Google Ireland Limited / Google LLC, as the provider of Firebase, AdMob and Google Ads. Google's policy: https://policies.google.com/privacy . Data may be processed outside your country, including in the United States, under Google's standard contractual safeguards. We do not sell personal data.
 
 5. HOW LONG
 Analytics data: up to 14 months. Crash reports: 90 days. Advertising data: as set by Google. Data on your device: until you delete the game.
@@ -57,7 +59,7 @@ If the game starts to use data in a new way, we update this policy and its date 
 
 MERRY PIER - GİZLİLİK POLİTİKASI
 
-Son güncelleme: 28 Kasım 2026
+Son güncelleme: 29 Kasım 2026
 
 Merry Pier, CodingTech Studio (Başakşehir / İstanbul, Türkiye) tarafından yapılan bir mobil oyundur. Bu metin oyunun hangi verileri, neden kullandığını ve sizin neler yapabileceğinizi anlatır. Oyun yetişkinler için yapılmıştır; çocuklara yönelik değildir.
 
@@ -70,6 +72,8 @@ Merry Pier, CodingTech Studio (Başakşehir / İstanbul, Türkiye) tarafından y
 
 a) Oyun analizi - yalnızca kabul ederseniz
 Gizlilik penceresinde kabul ederseniz Google Analytics for Firebase şunları alır: uygulama örneği kimliği (bu kuruluma özel rastgele bir kimlik), oynanış olayları (örneğin "sipariş verildi", "bölge bitti") ve genel cihaz bilgisi (model, işletim sistemi, dil, ülke). Bunu oyunu dengelemek ve iyileştirmek için kullanırız. Adınızı, e-postanızı, kişilerinizi, fotoğraflarınızı ya da kesin konumunuzu göndermeyiz. Analiz açıkken bir şey satın alırsanız olaylar hangi ürünün alındığını da içerir (yalnızca ürünün adı: fiyat ya da ödeme bilgisi yok). Kabul etmezseniz analiz kapalı kalır.
+
+Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre dışındaki Android telefon ve tabletlerde, aynı izinle bu oynanış istatistikleri, Merry Pier için verdiğimiz kendi reklamlarımızın ne kadar işe yaradığını ölçmek için de kullanılır. Bunun için Google Analytics for Firebase, Google Ads hesabımıza bağlanır; böylece Google Ads, örneğin reklamlarımızdan birini gördükten sonra oyunu yükleyen oyunculardan kaçının oyunu oynamaya devam ettiğini sayabilir. Google bu durumda istatistikleri cihazınızın reklam kimliğiyle ilişkilendirebilir. İstatistikler, gördüğünüz reklamları kişiselleştirmek için hiçbir zaman kullanılmaz. Gizlilik penceresi bunu "Oyun analizi" anahtarının altında söyler. İstatistikler iPhone ve iPad'de ve Avrupa Ekonomik Alanı, Birleşik Krallık ile İsviçre'de bu şekilde kullanılmaz. Oyun analizine bu ekleme yapılmadan önce izin verdiyseniz istatistikleriniz bu şekilde kullanılmaz: oyun size güncellenmiş gizlilik penceresini bir kez, "Oyun analizi" anahtarı yeniden kapalı olarak gösterir; siz anahtarı açıp seçiminizi orada kaydetmedikçe hiçbir şey gönderilmez. İstediğiniz zaman geri almak için: Ayarlar (dişli) > Gizlilik seçenekleri > Seçimimi değiştir yolundan "Oyun analizi"ni kapatın; iki kullanım da durur.
 
 b) Çökme raporları
 Oyun çökerse Firebase Crashlytics bir çökme raporu alır: kodda neyin ters gittiği, cihaz modeli, işletim sistemi ve uygulama sürümü, kurulum kimliği. Yalnızca hataları düzeltmek için kullanırız. Hukuki dayanak: çalışan bir oyun sunmadaki meşru menfaatimiz.
@@ -86,7 +90,7 @@ e) Puanlama penceresi ve diğer oyunlarımız
 Oyun, yüklendiği mağazadan (Google Play veya App Store) mağazanın kendi puanlama penceresini göstermesini isteyebilir. Android'de Ayarlar'da diğer oyunlarımız, Google Play sayfalarına giden bir bağlantıyla listelenir; iPhone ve iPad'de liste yalnızca App Store'da bulunan oyunlarımız için, App Store sayfalarına giden bağlantıyla görünür. Bağlantıya dokunmak mağazayı açar. İkisi için de bizden veri gitmez; Android'de bağlantı Google Play'e yalnızca hangi oyunumuzdan açıldığını söyler. Mağazada yaptıklarınız Google'ın veya Apple'ın gizlilik politikasına tabidir.
 
 f) İzinler
-Android: internet erişimi (çökme raporları, analiz, reklamlar), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın alımlar) ve Firebase ile AdMob kitaplıklarının eklediği teknik izinler (ağ durumu, veri gönderirken cihazı uyanık tutma, oyunun nasıl yüklendiğini okuma).
+Android: internet erişimi (çökme raporları, analiz, reklamlar), reklam kimliği (reklamlar; ayrıca "Oyun analizi" bölümünde anlatıldığı şekilde kendi reklamlarımızın ölçümü), faturalandırma (Google Play üzerinden satın alımlar) ve Firebase ile AdMob kitaplıklarının eklediği teknik izinler (ağ durumu, veri gönderirken cihazı uyanık tutma, oyunun nasıl yüklendiğini okuma).
 
 iPhone ve iPad: oyun açılırken hiçbir izin istemez. Apple'ın izleme izni yalnızca "Reklam" bölümünde anlatıldığı şekilde sorulur. Satın alımlar App Store üzerinden yapılır. Oyun kamera, mikrofon, fotoğraflar, konum, kişiler veya bildirim kullanmaz.
 
@@ -97,7 +101,7 @@ iPhone ve iPad: oyun açılırken hiçbir izin istemez. Apple'ın izleme izni ya
 - Reklam kimliğinizi cihaz ayarlarınızdan sıfırlayabilir ya da kapatabilirsiniz (Android); izleme iznini Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden geri alabilirsiniz (iPhone ve iPad).
 
 4. VERİYİ KİM ALIR
-Firebase ve AdMob'un sağlayıcısı olarak Google Ireland Limited / Google LLC. Google'ın politikası: https://policies.google.com/privacy . Veriler, Google'ın standart sözleşme güvenceleriyle, Amerika Birleşik Devletleri dahil ülkeniz dışında işlenebilir. Kişisel veri satmayız.
+Firebase, AdMob ve Google Ads'in sağlayıcısı olarak Google Ireland Limited / Google LLC. Google'ın politikası: https://policies.google.com/privacy . Veriler, Google'ın standart sözleşme güvenceleriyle, Amerika Birleşik Devletleri dahil ülkeniz dışında işlenebilir. Kişisel veri satmayız.
 
 5. NE KADAR SÜRE
 Analiz verisi: en çok 14 ay. Çökme raporları: 90 gün. Reklam verisi: Google'ın belirlediği süre. Cihazınızdaki veri: oyunu silene kadar.
