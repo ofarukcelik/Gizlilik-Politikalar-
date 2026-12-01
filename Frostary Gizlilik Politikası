@@ -18,7 +18,7 @@ Your progress, coins, boosters, collection and settings are stored only on your 
 When the game crashes, a crash report is sent to Google Firebase Crashlytics so that we can find and fix the error. A report holds the error trace, the device model, the operating system version, the game version and an installation identifier created by Crashlytics. It does not hold your name, e-mail address, contacts or location. Legal basis: our legitimate interest in keeping the game working.
 
 
-Game settings: when the game starts it asks Google Firebase Remote Config for balance settings (for example reward amounts and how often ads may appear). The request carries a Firebase installation identifier, the game version, and your language and country setting. It holds nothing about how you play and is not used to treat players differently. Legal basis: our legitimate interest in keeping the game balanced.
+Game settings: when the game starts it asks Google Firebase Remote Config for balance settings (for example reward amounts and prices; never anything about ads). The request carries a Firebase installation identifier, the game version, and your language and country setting. It holds nothing about how you play and is not used to treat players differently. Legal basis: our legitimate interest in keeping the game balanced.
 
 
 3. Play statistics (only if you allow them)
@@ -101,7 +101,7 @@ Frostary yetişkinler için yapılmıştır. Çocuklara yönelik değildir ve bi
 Oyun çöktüğünde, hatayı bulup düzeltebilmemiz için Google Firebase Crashlytics'e bir çökme raporu gönderilir. Rapor; hata izini, cihaz modelini, işletim sistemi sürümünü, oyun sürümünü ve Crashlytics'in oluşturduğu bir kurulum kimliğini içerir. Adınızı, e-posta adresinizi, kişilerinizi veya konumunuzu içermez. Hukuki sebep: oyunun çalışır kalmasındaki meşru menfaatimiz.
 
 
-Oyun ayarları: oyun açılırken denge ayarlarını (örneğin ödül miktarları ve reklamların ne sıklıkta çıkabileceği) Google Firebase Remote Config'ten ister. İstek; bir Firebase kurulum kimliği, oyun sürümü ile dil ve ülke ayarınızı taşır. Nasıl oynadığınıza dair hiçbir şey içermez ve oyunculara farklı davranmak için kullanılmaz. Hukuki sebep: oyunu dengeli tutmadaki meşru menfaatimiz.
+Oyun ayarları: oyun açılırken denge ayarlarını (örneğin ödül miktarları ve fiyatlar; reklamlarla ilgili hiçbir şey değil) Google Firebase Remote Config'ten ister. İstek; bir Firebase kurulum kimliği, oyun sürümü ile dil ve ülke ayarınızı taşır. Nasıl oynadığınıza dair hiçbir şey içermez ve oyunculara farklı davranmak için kullanılmaz. Hukuki sebep: oyunu dengeli tutmadaki meşru menfaatimiz.
 
 
 3. Oyun istatistikleri (yalnızca izin verirseniz)
