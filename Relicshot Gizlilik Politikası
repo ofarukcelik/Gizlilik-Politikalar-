@@ -1,6 +1,6 @@
 Relicshot - Privacy Policy
 
-Last updated: 4 December 2026
+Last updated: 5 December 2026
 
 Relicshot is a mobile puzzle game made by CodingTech Studio, Başakşehir / İstanbul, Türkiye ("we").
 Contact: codingtechstudio@gmail.com
@@ -27,7 +27,7 @@ The game collects play statistics only with your consent. It asks once in its ow
 
 4. Ads
 
-The game can show ads through Google AdMob: short videos you choose to watch for a reward (extra balls, double coins, an extra life), a small banner at the bottom of the screen from level 6, and, from level 16, at most one full-screen ad after every few won levels, never during play. Any purchase in the shop turns the full-screen ads off for good; the "Remove ads" purchase also turns the banner off. To show and measure ads, Google receives the advertising identifier of your device, your IP address (from which an approximate location is derived), device information and your interactions with the ads.
+The game can show ads through Google AdMob: short videos you choose to watch for a reward (extra balls, double coins, an extra life), a small banner at the bottom of the screen from level 6, and, from level 5, at most one full-screen ad after every five won levels (never in a new player's first minutes, never right after a video you chose to watch, at least two minutes apart), never during play. Any purchase in the shop turns the full-screen ads off for good; the "Remove ads" purchase also turns the banner off. To show and measure ads, Google receives the advertising identifier of your device, your IP address (from which an approximate location is derived), device information and your interactions with the ads.
 
 Before any ad is requested, Google's consent form asks for your choice where the law requires it (for example in the European Economic Area, the United Kingdom and Switzerland). You can change your choice at any time under Settings > Privacy choices. You can also reset or delete the advertising identifier in your device settings.
 
@@ -42,7 +42,7 @@ Google Ireland Limited / Google LLC, as the provider of Firebase Crashlytics, Go
 
 Purchases: if you buy something in the shop, the payment is handled entirely by Google Play (or the App Store). We never see your card or payment details. The game only learns from the store which product was bought, so that it can add it to your game. "Restore purchases" in the shop asks the store again which one-time products your store account owns.
 
-Rating and our other games: on Android the main menu's "Rate us" button opens the game's Google Play page, and after a few won levels the game may ask Google Play to show its own rating window. On iPhone and iPad there is no such button; after a few levels the game may ask the App Store to show Apple's own rating window. On Android, Settings also lists our other games with a link to their Google Play pages; this list does not appear on iPhone and iPad. Tapping a link opens the store. We send no data for any of these; on Android a link to another game only tells Google Play which of our games it was opened from. What you do in the store is covered by the privacy policy of Google or Apple.
+Rating and our other games: on Android the main menu's "Rate us" button opens the game's Google Play page, and after a few won levels the game may ask Google Play to show its own rating window. On iPhone and iPad there is no such button; after a few levels the game may ask the App Store to show Apple's own rating window. The main menu ("Our games") and Settings also list our other games: on Android with a link to their Google Play pages, on iPhone and iPad with a link to their App Store pages (only games already on the App Store). Tapping a link opens the store. We send no data for any of these; on Android a link to another game only tells Google Play which of our games it was opened from. If you allowed play statistics, the game counts which of our games you opened, without any personal data. What you do in the store is covered by the privacy policy of Google or Apple.
 
 
 6. How long data is kept
@@ -57,9 +57,11 @@ Depending on where you live (for example under the GDPR, the UK GDPR or the Turk
 
 8. Permissions
 
-Internet access (crash reports, statistics, ads, purchases), vibration (short feedback pulses you can switch off in Settings), the advertising identifier (ads), billing (purchases through Google Play) and the install referrer (added by Firebase to tell where the game was installed from).
+Internet access (crash reports, statistics, ads, purchases), vibration (short feedback pulses you can switch off in Settings), the advertising identifier (ads), billing (purchases through Google Play), notifications (on Android 13 and later, only if you say yes to the daily reminder, see "Daily reminder") and the install referrer (added by Firebase to tell where the game was installed from).
 
-iPhone and iPad: the game asks for no permission when it starts. Apple's tracking permission is asked only as described under "Ads". Purchases go through the App Store. Short taps use the device's haptic feedback (no permission). The game uses no camera, microphone, photos, location, contacts or notifications.
+iPhone and iPad: the game asks for no permission when it starts. Apple's tracking permission is asked only as described under "Ads". Purchases go through the App Store. Short taps use the device's haptic feedback (no permission). Notification permission is asked only for the daily reminder, as described under "Daily reminder". The game uses no camera, microphone, photos, location or contacts.
+
+Daily reminder (Android and iPhone/iPad): after you have won a few levels, the game asks once whether you want one reminder a day, in the evening, when your daily reward is ready. Only if you say yes does your device ask for permission to show notifications. The reminder is a local notification: it is scheduled on your device, no push service or notification token is used, and nothing about it is sent to us or anyone else. At most one a day, never between 21:00 and 09:00. You can switch it off in the game's Settings or in your device settings.
 
 
 9. Changes
@@ -72,7 +74,7 @@ If this policy changes, the date at the top changes and the new text is publishe
 
 Relicshot - Gizlilik Politikası
 
-Son güncelleme: 4 Aralık 2026
+Son güncelleme: 5 Aralık 2026
 
 Relicshot, CodingTech Studio (Başakşehir / İstanbul, Türkiye) tarafından yapılan bir mobil bulmaca oyunudur ("biz").
 İletişim: codingtechstudio@gmail.com
@@ -99,7 +101,7 @@ Oyun, istatistikleri yalnızca açık rızanızla toplar. Bunu kendi "Oyun istat
 
 4. Reklamlar
 
-Oyun, Google AdMob aracılığıyla reklam gösterebilir: ödül karşılığında (ek gülle, iki kat jeton, ek can) izlemeyi sizin seçtiğiniz kısa videolar, 6. seviyeden itibaren ekranın altında küçük bir banner reklam ve 16. seviyeden itibaren birkaç kazanılan seviyede bir, kazanılan seviyenin ardından en fazla bir tam ekran reklam; oyun sırasında asla. Mağazadan yapılan herhangi bir satın alım tam ekran reklamları kalıcı olarak kapatır; "Reklamları kaldır" satın alımı banner'ı da kapatır. Reklam gösterip ölçebilmek için Google; cihazınızın reklam kimliğini, IP adresinizi (buradan yaklaşık konum çıkarılır), cihaz bilgisini ve reklamlarla etkileşiminizi alır.
+Oyun, Google AdMob aracılığıyla reklam gösterebilir: ödül karşılığında (ek gülle, iki kat jeton, ek can) izlemeyi sizin seçtiğiniz kısa videolar, 6. seviyeden itibaren ekranın altında küçük bir banner reklam ve 5. seviyeden itibaren her beş kazanılan seviyede bir, kazanılan seviyenin ardından en fazla bir tam ekran reklam (yeni oyuncunun ilk dakikalarında, izlemeyi seçtiğiniz bir videonun hemen ardından ve iki dakikadan kısa arayla asla); oyun sırasında asla. Mağazadan yapılan herhangi bir satın alım tam ekran reklamları kalıcı olarak kapatır; "Reklamları kaldır" satın alımı banner'ı da kapatır. Reklam gösterip ölçebilmek için Google; cihazınızın reklam kimliğini, IP adresinizi (buradan yaklaşık konum çıkarılır), cihaz bilgisini ve reklamlarla etkileşiminizi alır.
 
 Yasanın gerektirdiği yerlerde (örneğin Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre) herhangi bir reklam istenmeden önce Google'ın rıza formu seçiminizi sorar. Seçiminizi istediğiniz zaman Ayarlar > Gizlilik seçimleri bölümünden değiştirebilirsiniz. Reklam kimliğini cihaz ayarlarınızdan sıfırlayabilir veya silebilirsiniz.
 
@@ -114,7 +116,7 @@ Firebase Crashlytics, Google Analytics for Firebase ve AdMob'un sağlayıcısı 
 
 Satın alımlar: mağazadan bir şey satın alırsanız ödemeyi tümüyle Google Play (veya App Store) yürütür. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Oyun, mağazadan yalnızca hangi ürünün satın alındığını öğrenir ve ürünü oyununuza ekler. Mağazadaki "Satın alımları geri yükle" düğmesi, mağaza hesabınızın sahip olduğu tek seferlik ürünleri mağazaya yeniden sorar.
 
-Puanlama ve diğer oyunlarımız: Android'de ana menüdeki "Bizi değerlendir" düğmesi oyunun Google Play sayfasını açar; birkaç seviye kazandıktan sonra oyun, Google Play'den kendi puanlama penceresini göstermesini de isteyebilir. iPhone ve iPad'de böyle bir düğme yoktur; birkaç seviyeden sonra oyun, App Store'dan Apple'ın kendi puanlama penceresini göstermesini isteyebilir. Android'de Ayarlar, diğer oyunlarımızı Google Play sayfalarının bağlantısıyla listeler; bu liste iPhone ve iPad'de görünmez. Bir bağlantıya dokunmak mağazayı açar. Bunların hiçbiri için bizden veri gitmez; Android'de başka bir oyunun bağlantısı Google Play'e yalnızca hangi oyunumuzdan açıldığını bildirir. Mağazada yaptıklarınız Google'ın veya Apple'ın gizlilik politikasına tabidir.
+Puanlama ve diğer oyunlarımız: Android'de ana menüdeki "Bizi değerlendir" düğmesi oyunun Google Play sayfasını açar; birkaç seviye kazandıktan sonra oyun, Google Play'den kendi puanlama penceresini göstermesini de isteyebilir. iPhone ve iPad'de böyle bir düğme yoktur; birkaç seviyeden sonra oyun, App Store'dan Apple'ın kendi puanlama penceresini göstermesini isteyebilir. Ana menü ("Oyunlarımız") ve Ayarlar diğer oyunlarımızı da listeler: Android'de Google Play sayfalarının, iPhone ve iPad'de App Store sayfalarının bağlantısıyla (yalnızca App Store'da yayında olan oyunlar). Bir bağlantıya dokunmak mağazayı açar. Bunların hiçbiri için bizden veri gitmez; Android'de başka bir oyunun bağlantısı Google Play'e yalnızca hangi oyunumuzdan açıldığını bildirir. Oyun istatistiklerine izin verdiysen, oyun hangi oyunumuzu açtığını kişisel veri olmadan sayar. Mağazada yaptıklarınız Google'ın veya Apple'ın gizlilik politikasına tabidir.
 
 
 6. Veriler ne kadar saklanır
@@ -129,9 +131,11 @@ Yaşadığınız yere göre (örneğin GDPR, Birleşik Krallık GDPR'ı veya 669
 
 8. İzinler
 
-İnternet erişimi (çökme raporları, istatistikler, reklamlar, satın alımlar), titreşim (Ayarlar'dan kapatabileceğiniz kısa geri bildirim darbeleri), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın alımlar) ve yükleme kaynağı (Firebase'in eklediği, oyunun nereden yüklendiğini bildiren izin).
+İnternet erişimi (çökme raporları, istatistikler, reklamlar, satın alımlar), titreşim (Ayarlar'dan kapatabileceğiniz kısa geri bildirim darbeleri), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın alımlar), bildirimler (Android 13 ve sonrasında, yalnızca günlük hatırlatmaya evet derseniz; "Günlük hatırlatma" bölümüne bakın) ve yükleme kaynağı (Firebase'in eklediği, oyunun nereden yüklendiğini bildiren izin).
 
-iPhone ve iPad: oyun açılırken hiçbir izin istemez. Apple'ın izleme izni yalnızca "Reklamlar" bölümünde anlatıldığı şekilde sorulur. Satın alımlar App Store üzerinden yapılır. Kısa dokunuşlar cihazın dokunsal geri bildirimini kullanır (izin gerekmez). Oyun kamera, mikrofon, fotoğraflar, konum, kişiler veya bildirim kullanmaz.
+iPhone ve iPad: oyun açılırken hiçbir izin istemez. Apple'ın izleme izni yalnızca "Reklamlar" bölümünde anlatıldığı şekilde sorulur. Satın alımlar App Store üzerinden yapılır. Kısa dokunuşlar cihazın dokunsal geri bildirimini kullanır (izin gerekmez). Bildirim izni yalnızca "Günlük hatırlatma" bölümünde anlatılan hatırlatma için sorulur. Oyun kamera, mikrofon, fotoğraflar, konum veya kişiler kullanmaz.
+
+Günlük hatırlatma (Android ve iPhone/iPad): birkaç seviye kazandıktan sonra oyun, günlük ödülünüz hazır olduğunda akşam bir hatırlatma isteyip istemediğinizi bir kez sorar. Yalnızca evet derseniz cihazınız bildirim göstermek için izin ister. Hatırlatma yerel bir bildirimdir: cihazınızda planlanır, anlık bildirim servisi ya da bildirim kimliği kullanılmaz ve bununla ilgili hiçbir bilgi bize ya da başkasına gönderilmez. Günde en fazla bir kez, 21:00 ile 09:00 arasında asla. Oyunun Ayarlar bölümünden ya da cihaz ayarlarından kapatabilirsiniz.
 
 
 9. Değişiklikler
