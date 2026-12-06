@@ -1,6 +1,6 @@
 Foldpeak - Privacy Policy
 
-Last updated: 4 December 2026
+Last updated: 6 December 2026
 
 Foldpeak is a mobile solitaire card game made by CodingTech Studio, Başakşehir / İstanbul, Türkiye ("we").
 Contact: codingtechstudio@gmail.com
@@ -50,7 +50,9 @@ Depending on where you live (for example under the GDPR, the UK GDPR or the Turk
 
 7. Permissions
 
-Internet access and network state (ads, purchases), the advertising identifier (ads), billing (purchases through Google Play) and vibration (short feedback pulses you can switch off in Settings). These are Android permissions. On iPhone and iPad the game asks for no permission when it starts; the only permission it may ask for is Apple's tracking permission, as described in section 2. Vibration on iPhone needs no permission. The game uses no camera, microphone, photos, location, contacts or notifications.
+Internet access and network state (ads, purchases), the advertising identifier (ads), billing (purchases through Google Play), vibration (short feedback pulses you can switch off in Settings) and notifications (on Android 13 and later; only if you say yes to the daily reminder, see below). These are Android permissions. On iPhone and iPad the game asks for no permission when it starts; it may ask for Apple's tracking permission, as described in section 2, and for notifications only if you say yes to the daily reminder. Vibration on iPhone needs no permission. The game uses no camera, microphone, photos, location or contacts.
+
+Daily reminder (Android and iPhone/iPad): after you have played a little, the game asks once whether you want one reminder a day, in the evening, when your next daily gift is ready. Only if you say yes does it ask your device for permission to show notifications. The reminder is a local notification: it is created and scheduled on your device, no push service is used and nothing is sent to us or to anyone else. You can switch it off in the game's Settings or in your device settings.
 
 
 8. Changes
@@ -63,7 +65,7 @@ If this policy changes, the date at the top changes and the new text is publishe
 
 Foldpeak - Gizlilik Politikası
 
-Son güncelleme: 4 Aralık 2026
+Son güncelleme: 6 Aralık 2026
 
 Foldpeak, CodingTech Studio (Başakşehir / İstanbul, Türkiye) tarafından yapılan bir mobil solitaire kart oyunudur ("biz").
 İletişim: codingtechstudio@gmail.com
@@ -113,7 +115,9 @@ Yaşadığınız yere göre (örneğin GDPR, Birleşik Krallık GDPR'ı veya 669
 
 7. İzinler
 
-İnternet erişimi ve ağ durumu (reklamlar, satın almalar), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın almalar) ve titreşim (Ayarlar'dan kapatabileceğiniz kısa geri bildirim titreşimleri). Bunlar Android izinleridir. iPhone ve iPad'de oyun açılırken hiçbir izin istemez; isteyebileceği tek izin, 2. bölümde anlatılan Apple izleme iznidir. iPhone'da titreşim için izin gerekmez. Oyun kamera, mikrofon, fotoğraflar, konum, kişiler veya bildirim kullanmaz.
+İnternet erişimi ve ağ durumu (reklamlar, satın almalar), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın almalar), titreşim (Ayarlar'dan kapatabileceğiniz kısa geri bildirim titreşimleri) ve bildirimler (Android 13 ve sonrasında; yalnızca günlük hatırlatmaya evet derseniz, aşağıya bakın). Bunlar Android izinleridir. iPhone ve iPad'de oyun açılırken hiçbir izin istemez; 2. bölümde anlatılan Apple izleme iznini ve yalnızca günlük hatırlatmaya evet derseniz bildirim iznini isteyebilir. iPhone'da titreşim için izin gerekmez. Oyun kamera, mikrofon, fotoğraflar, konum veya kişiler kullanmaz.
+
+Günlük hatırlatma (Android ve iPhone/iPad): biraz oynadıktan sonra oyun, bir sonraki günlük hediyeniz hazır olduğunda akşamları günde bir hatırlatma isteyip istemediğinizi bir kez sorar. Yalnızca evet derseniz cihazınızdan bildirim izni ister. Hatırlatma yerel bir bildirimdir: cihazınızda oluşturulur ve zamanlanır, anlık bildirim (push) hizmeti kullanılmaz, bize ya da başka birine hiçbir şey gönderilmez. Oyunun Ayarlar bölümünden ya da cihaz ayarlarınızdan kapatabilirsiniz.
 
 
 8. Değişiklikler
