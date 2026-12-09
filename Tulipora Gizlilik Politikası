@@ -1,6 +1,6 @@
 Tulipora - Privacy Policy
 
-Last updated: 2 December 2026
+Last updated: 10 December 2026
 
 Tulipora is a mobile logic puzzle game made by CodingTech Studio, Başakşehir / İstanbul, Türkiye ("we").
 Contact: codingtechstudio@gmail.com
@@ -17,7 +17,7 @@ Your progress, coins, hints, collection, achievements, daily puzzle streak and s
 
 The game uses Google Firebase:
 - Crash reports (Firebase Crashlytics): if the game crashes, a report with the error, the device model, the operating system and app version and a random installation identifier is sent, so that we can fix the error. This is our legitimate interest in a working game; the report contains nothing you typed and no account.
-- Play statistics (Firebase Analytics): only if you allow them in the "Play statistics" window or in Settings > Play statistics. Then the game sends events such as a puzzle started or finished, its rule and difficulty, hints and rewards used, together with a random app-instance identifier and general device information (model, operating system, language, country). They are used only to improve the game, never for ads, and you can switch them off at any time. Without your permission nothing is collected.
+- Play statistics (Firebase Analytics): only if you allow them in the "Play statistics" window or in Settings > Play statistics. Then the game sends events such as a puzzle started or finished, its rule and difficulty, hints and rewards used, together with a random app-instance identifier and general device information (model, operating system, language, country). They are used only to improve the game, never for ads, and you can switch them off at any time. While statistics are on, Firebase also records an in-app purchase on its own (the product, its price and currency; never any payment details). Without your permission nothing is collected.
 
 
 3. Ads
@@ -42,7 +42,7 @@ If you buy something in the shop, the payment is handled entirely by the store t
 
 Google Ireland Limited / Google LLC, as the provider of Firebase, AdMob and Google Play billing. On iPhone and iPad, purchases and the rating window are handled by Apple (the App Store) under Apple's own privacy policy; the game sends Apple nothing beyond what the App Store needs to complete a purchase you start. Google may process data on servers outside your country, including the United States; it relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. We do not sell your data and we share it with no one else.
 
-Rating window and our other games: the game may ask the store it was installed from (Google Play or the App Store) to show the store's own rating window. On Android, Settings lists our other games with a link to their Google Play pages; on iPhone and iPad the list shows only our games that are on the App Store, with a link to their App Store pages, and it is not shown while there are none. Tapping a link opens the store. We send no data for either; on Android the link only tells Google Play which of our games it was opened from. What you do in the store is covered by the privacy policy of Google or Apple.
+Rating window and our other games: the game may ask the store it was installed from (Google Play or the App Store) to show the store's own rating window. "Rate us" in the main menu opens this game's page in the store (on iPhone and iPad, the App Store page where you can write a review). On Android, Settings lists our other games with a link to their Google Play pages; on iPhone and iPad the list shows only our games that are on the App Store, with a link to their App Store pages, and it is not shown while there are none. Tapping a link opens the store. We send no data for either; on Android the link only tells Google Play which of our games it was opened from. What you do in the store is covered by the privacy policy of Google or Apple.
 
 
 6. How long data is kept
@@ -70,7 +70,7 @@ If this policy changes, the date at the top changes and the new text is publishe
 
 Tulipora - Gizlilik Politikası
 
-Son güncelleme: 2 Aralık 2026
+Son güncelleme: 10 Aralık 2026
 
 Tulipora, CodingTech Studio (Başakşehir / İstanbul, Türkiye) tarafından yapılan bir mobil mantık bulmacası oyunudur ("biz").
 İletişim: codingtechstudio@gmail.com
@@ -87,7 +87,7 @@ Tulipora yetişkinler için yapılmıştır. Çocuklara yönelik değildir ve bi
 
 Oyun Google Firebase kullanır:
 - Çökme raporları (Firebase Crashlytics): oyun çökerse, hatayı düzeltebilmemiz için hata bilgisi, cihaz modeli, işletim sistemi ve uygulama sürümü ile rastgele bir kurulum kimliği içeren bir rapor gönderilir. Bu, çalışan bir oyun için meşru menfaatimizdir; raporda yazdığınız hiçbir şey ve hesap bilgisi bulunmaz.
-- Oyun istatistikleri (Firebase Analytics): yalnızca "Oyun istatistikleri" penceresinde ya da Ayarlar > Oyun istatistikleri bölümünde izin verirseniz. O zaman oyun; bir bulmacanın başlaması veya bitmesi, kuralı ve zorluğu, kullanılan ipuçları ve ödüller gibi olayları, rastgele bir uygulama örneği kimliği ve genel cihaz bilgisiyle (model, işletim sistemi, dil, ülke) birlikte gönderir. Bunlar yalnızca oyunu geliştirmek için kullanılır, hiçbir zaman reklam için kullanılmaz ve istediğiniz zaman kapatabilirsiniz. İzniniz olmadan hiçbir şey toplanmaz.
+- Oyun istatistikleri (Firebase Analytics): yalnızca "Oyun istatistikleri" penceresinde ya da Ayarlar > Oyun istatistikleri bölümünde izin verirseniz. O zaman oyun; bir bulmacanın başlaması veya bitmesi, kuralı ve zorluğu, kullanılan ipuçları ve ödüller gibi olayları, rastgele bir uygulama örneği kimliği ve genel cihaz bilgisiyle (model, işletim sistemi, dil, ülke) birlikte gönderir. Bunlar yalnızca oyunu geliştirmek için kullanılır, hiçbir zaman reklam için kullanılmaz ve istediğiniz zaman kapatabilirsiniz. İstatistikler açıkken Firebase bir uygulama içi satın almayı da kendiliğinden kaydeder (ürün, fiyatı ve para birimi; ödeme bilgisi asla). İzniniz olmadan hiçbir şey toplanmaz.
 
 
 3. Reklamlar
@@ -112,7 +112,7 @@ Mağazadan bir şey satın alırsanız ödemeyi tamamen oyunun yüklendiği mağ
 
 Firebase'in, AdMob'un ve Google Play faturalandırmasının sağlayıcısı olarak Google Ireland Limited / Google LLC. iPhone ve iPad'de satın almaları ve puanlama penceresini Apple (App Store) kendi gizlilik politikasına göre yürütür; oyun Apple'a, sizin başlattığınız bir satın almayı App Store'un tamamlaması için gerekenden başka bir şey göndermez. Google verileri, Amerika Birleşik Devletleri dahil ülkeniz dışındaki sunucularda işleyebilir; bunun için AB-ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine dayanır. Verilerinizi satmayız ve başka kimseyle paylaşmayız.
 
-Puanlama penceresi ve diğer oyunlarımız: Oyun, yüklendiği mağazadan (Google Play ya da App Store) mağazanın kendi puanlama penceresini göstermesini isteyebilir. Android'de Ayarlar'da diğer oyunlarımız, Google Play sayfalarına giden bir bağlantıyla listelenir; iPhone ve iPad'de liste yalnızca App Store'da bulunan oyunlarımızı, App Store sayfalarına giden bağlantıyla gösterir ve böyle bir oyun yokken gösterilmez. Bağlantıya dokunmak mağazayı açar. İkisi için de bizden veri gitmez; Android'de bağlantı Google Play'e yalnızca hangi oyunumuzdan açıldığını söyler. Mağazada yaptıklarınız Google'ın veya Apple'ın gizlilik politikasına tabidir.
+Puanlama penceresi ve diğer oyunlarımız: Oyun, yüklendiği mağazadan (Google Play ya da App Store) mağazanın kendi puanlama penceresini göstermesini isteyebilir. Ana menüdeki "Bizi değerlendir" düğmesi oyunun mağaza sayfasını açar (iPhone ve iPad'de yorum yazabileceğiniz App Store sayfasını). Android'de Ayarlar'da diğer oyunlarımız, Google Play sayfalarına giden bir bağlantıyla listelenir; iPhone ve iPad'de liste yalnızca App Store'da bulunan oyunlarımızı, App Store sayfalarına giden bağlantıyla gösterir ve böyle bir oyun yokken gösterilmez. Bağlantıya dokunmak mağazayı açar. İkisi için de bizden veri gitmez; Android'de bağlantı Google Play'e yalnızca hangi oyunumuzdan açıldığını söyler. Mağazada yaptıklarınız Google'ın veya Apple'ın gizlilik politikasına tabidir.
 
 
 6. Saklama süresi

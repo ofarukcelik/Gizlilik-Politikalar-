@@ -1,6 +1,6 @@
 Frostary - Privacy Policy
 
-Last updated: 9 December 2026
+Last updated: 10 December 2026
 
 Frostary is a mobile puzzle game made by CodingTech Studio, Başakşehir / İstanbul, Türkiye ("we").
 Contact: codingtechstudio@gmail.com
@@ -21,7 +21,7 @@ When the game crashes, a crash report is sent to Google Firebase Crashlytics so 
 
 3. Play statistics (only if you allow them)
 
-The first time you open the game it asks whether it may collect play statistics. If you choose "Allow", the game sends events such as "level started", "level completed", "booster used" or "coins spent" to Google Analytics for Firebase, together with an app-instance identifier, coarse device information (model, operating system, language, country) and the time. We use them to see where players get stuck and to balance the levels. Legal basis: your consent.
+The first time you open the game it asks whether it may collect play statistics. If you choose "Allow", the game sends events such as "level started", "level completed", "booster used" or "coins spent" to Google Analytics for Firebase, together with an app-instance identifier, coarse device information (model, operating system, language, country) and the time. We use them to see where players get stuck and to balance the levels. If you buy something while statistics are allowed, the events "purchase started" and "purchase completed" also name the product; never any payment details. Legal basis: your consent.
 
 Measuring our own advertising (Android only, and not in the European Economic Area, the United Kingdom or Switzerland): with the same permission, the play statistics are also used to measure how well our own advertising for Frostary works, for example whether players who installed the game after seeing one of our ads go on to play it. For this, Google Analytics for Firebase is linked to our Google Ads account, and Google Ads receives the statistics. Google may then associate them with the advertising identifier of your device. This use does not take place on iPhone and iPad, and it does not take place in the European Economic Area, the United Kingdom and Switzerland, whatever you choose there. Legal basis: your consent.
 
@@ -40,7 +40,7 @@ The game shows ads through Google AdMob: videos you choose to watch for a reward
 
 In the European Economic Area, the United Kingdom and Switzerland, a consent form from Google asks for your choice before any ad is requested. Elsewhere the game asks with its own window. Without your consent to personalised ads, only non-personalised ads are requested. You can reopen your ad choices under Settings > Privacy options. You can also reset or delete the advertising identifier in your device settings.
 
-On iPhone and iPad, Google can read the advertising identifier only if you allow it in Apple's own permission window ("Allow Tracking"). The game shows that window only when you yourself choose personalised ads under Settings > Privacy options, or after you agreed in Google's consent form; never when the game starts. If you do not allow it, or never choose personalised ads, only non-personalised ads are requested and the game works the same. You can change the permission at any time in your device's Settings > Privacy & Security > Tracking.
+On iPhone and iPad, Google can read the advertising identifier only if you allow it in Apple's own permission window ("Allow Tracking"). The game shows that window only when you yourself choose personalised ads under Settings > Privacy options, or after you agreed in Google's consent form; never when the game starts. If you do not allow it, Google cannot read the advertising identifier. Outside the European Economic Area, the United Kingdom and Switzerland, only non-personalised ads are then requested unless you chose personalised ads and allowed tracking; in those three regions your choice in Google's consent form decides whether ads may be personalised. The game works the same either way. You can change the permission at any time in your device's Settings > Privacy & Security > Tracking.
 
 How Google uses data from apps that use its services: https://policies.google.com/technologies/partner-sites
 
@@ -51,7 +51,7 @@ Google Ireland Limited / Google LLC, as the provider of Firebase Crashlytics, Go
 
 Purchases: if you buy something in the shop, the payment is handled entirely by Google Play (or the App Store). We never see your card or payment details. The game only learns from the store which product was bought, and keeps the transaction identifier on your device so that a product is delivered once. "Restore purchases" in the shop asks the store again which one-time products your store account owns.
 
-Rating window and our other games: the game may ask the store it was installed from (Google Play or the App Store) to show the store's own rating window. The main menu and Settings list our other games with a link to their Google Play pages on Android; on iPhone and iPad the list appears only for games that are on the App Store, with a link to their App Store pages. Tapping a link opens the store. We send no data for either; on Android the link only tells Google Play which of our games it was opened from. If you allow play statistics, the game counts that the list was opened and which game was tapped, as described under "Play statistics". What you do in the store is covered by the privacy policy of Google or Apple.
+Rating window and our other games: the game may ask the store it was installed from (Google Play or the App Store) to show the store's own rating window. "Rate us" in the main menu opens this game's page in the store (on iPhone and iPad, the App Store page where you can write a review). The main menu and Settings list our other games with a link to their Google Play pages on Android; on iPhone and iPad the list appears only for games that are on the App Store, with a link to their App Store pages. Tapping a link opens the store. We send no data for either; on Android the link only tells Google Play which of our games it was opened from. If you allow play statistics, the game counts that the list was opened and which game was tapped, as described under "Play statistics". What you do in the store is covered by the privacy policy of Google or Apple.
 
 
 6. How long data is kept
@@ -66,7 +66,7 @@ Depending on where you live (for example under the GDPR, the UK GDPR or the Turk
 
 8. Permissions
 
-Android: internet access (crash reports, game settings, statistics, ads), vibration (short feedback pulses you can switch off in Settings), notifications (on Android 13 and later; only if you say yes to the game's daily reminder, see below), the advertising identifier (ads and, with your permission as described under "Play statistics", measuring our own advertising), and billing (purchases through Google Play).
+Android: internet access (crash reports, statistics, ads), vibration (short feedback pulses you can switch off in Settings), notifications (on Android 13 and later; only if you say yes to the game's daily reminder, see below), the advertising identifier (ads and, with your permission as described under "Play statistics", measuring our own advertising), and billing (purchases through Google Play).
 
 iPhone and iPad: the game asks for no permission when it starts. Apple's tracking permission is asked only as described under "Ads". Purchases go through the App Store. The game uses no camera, microphone, photos, location or contacts.
 
@@ -83,7 +83,7 @@ If this policy changes, the date at the top changes and the new text is publishe
 
 Frostary - Gizlilik Politikası
 
-Son güncelleme: 9 Aralık 2026
+Son güncelleme: 10 Aralık 2026
 
 Frostary, CodingTech Studio (Başakşehir / İstanbul, Türkiye) tarafından yapılan bir mobil bulmaca oyunudur ("biz").
 İletişim: codingtechstudio@gmail.com
@@ -104,7 +104,7 @@ Oyun çöktüğünde, hatayı bulup düzeltebilmemiz için Google Firebase Crash
 
 3. Oyun istatistikleri (yalnızca izin verirseniz)
 
-Oyunu ilk açtığınızda oyun istatistikleri toplayıp toplayamayacağını sorar. "İzin ver" derseniz oyun; "seviye başladı", "seviye tamamlandı", "güçlendirici kullanıldı" veya "jeton harcandı" gibi olayları, bir uygulama örnek kimliği, genel cihaz bilgisi (model, işletim sistemi, dil, ülke) ve zaman bilgisiyle birlikte Google Analytics for Firebase'e gönderir. Bunları oyuncuların nerede takıldığını görmek ve seviyeleri dengelemek için kullanırız. Hukuki sebep: açık rızanız.
+Oyunu ilk açtığınızda oyun istatistikleri toplayıp toplayamayacağını sorar. "İzin ver" derseniz oyun; "seviye başladı", "seviye tamamlandı", "güçlendirici kullanıldı" veya "jeton harcandı" gibi olayları, bir uygulama örnek kimliği, genel cihaz bilgisi (model, işletim sistemi, dil, ülke) ve zaman bilgisiyle birlikte Google Analytics for Firebase'e gönderir. Bunları oyuncuların nerede takıldığını görmek ve seviyeleri dengelemek için kullanırız. İstatistiklere izin verdiyseniz bir satın alma yaptığınızda "satın alma başladı" ve "satın alma tamamlandı" olayları ürünün adını da içerir; ödeme bilgisi asla gönderilmez. Hukuki sebep: açık rızanız.
 
 Kendi reklamlarımızın ölçümü (yalnızca Android'de; Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de yapılmaz): aynı izinle oyun istatistikleri, Frostary için verdiğimiz kendi reklamlarımızın ne kadar işe yaradığını ölçmek için de kullanılır; örneğin reklamımızı gördükten sonra oyunu yükleyen oyuncuların oyunu oynayıp oynamadığını görmek için. Bunun için Google Analytics for Firebase, Google Ads hesabımıza bağlanır ve istatistikler Google Ads'e iletilir. Google bu durumda istatistikleri cihazınızın reklam kimliğiyle ilişkilendirebilir. Bu kullanım iPhone ve iPad'de yapılmaz; Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de de, orada ne seçerseniz seçin, yapılmaz. Hukuki sebep: açık rızanız.
 
@@ -123,7 +123,7 @@ Oyun, Google AdMob aracılığıyla reklam gösterir: ödül karşılığında i
 
 Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de, herhangi bir reklam istenmeden önce Google'ın rıza formu seçiminizi sorar. Diğer yerlerde oyun kendi penceresiyle sorar. Kişiselleştirilmiş reklamlara rızanız yoksa yalnızca kişiselleştirilmemiş reklam istenir. Reklam seçimlerinizi Ayarlar > Gizlilik seçenekleri bölümünden yeniden açabilirsiniz. Reklam kimliğini cihaz ayarlarınızdan sıfırlayabilir veya silebilirsiniz.
 
-iPhone ve iPad'de Google, reklam kimliğini yalnızca Apple'ın kendi izin penceresinde ("İzlemeye İzin Ver") izin verirseniz okuyabilir. Oyun bu pencereyi yalnızca siz Ayarlar > Gizlilik seçenekleri bölümünde kişiselleştirilmiş reklamları seçtiğinizde veya Google'ın rıza formunda onay verdikten sonra gösterir; oyun açılırken hiçbir zaman göstermez. İzin vermezseniz veya kişiselleştirilmiş reklamları hiç seçmezseniz yalnızca kişiselleştirilmemiş reklam istenir ve oyun aynı şekilde çalışır. İzni dilediğiniz zaman cihazınızın Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirebilirsiniz.
+iPhone ve iPad'de Google, reklam kimliğini yalnızca Apple'ın kendi izin penceresinde ("İzlemeye İzin Ver") izin verirseniz okuyabilir. Oyun bu pencereyi yalnızca siz Ayarlar > Gizlilik seçenekleri bölümünde kişiselleştirilmiş reklamları seçtiğinizde veya Google'ın rıza formunda onay verdikten sonra gösterir; oyun açılırken hiçbir zaman göstermez. İzin vermezseniz Google reklam kimliğini okuyamaz. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre dışında, kişiselleştirilmiş reklamları seçip izlemeye izin vermediyseniz yalnızca kişiselleştirilmemiş reklam istenir; bu üç bölgede reklamların kişiselleştirilip kişiselleştirilemeyeceğine Google'ın rıza formundaki seçiminiz karar verir. Oyun her durumda aynı şekilde çalışır. İzni dilediğiniz zaman cihazınızın Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirebilirsiniz.
 
 Google'ın, hizmetlerini kullanan uygulamalardan gelen verileri nasıl kullandığı: https://policies.google.com/technologies/partner-sites
 
@@ -134,7 +134,7 @@ Firebase Crashlytics, Google Analytics for Firebase, AdMob ve, izninizle kendi r
 
 Satın alımlar: mağazadan bir şey satın alırsanız ödemeyi tümüyle Google Play (veya App Store) yürütür. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Oyun, mağazadan yalnızca hangi ürünün satın alındığını öğrenir ve ürünün bir kez teslim edilmesi için işlem kimliğini cihazınızda saklar. Mağazadaki "Satın alımları geri yükle" düğmesi, mağaza hesabınızın sahip olduğu tek seferlik ürünleri mağazaya yeniden sorar.
 
-Puanlama penceresi ve diğer oyunlarımız: Oyun, yüklendiği mağazadan (Google Play veya App Store) mağazanın kendi puanlama penceresini göstermesini isteyebilir. Android'de ana menüde ve Ayarlar'da diğer oyunlarımız, Google Play sayfalarına giden bir bağlantıyla listelenir; iPhone ve iPad'de liste yalnızca App Store'da bulunan oyunlarımız için, App Store sayfalarına giden bağlantıyla görünür. Bağlantıya dokunmak mağazayı açar. İkisi için de bizden veri gitmez; Android'de bağlantı Google Play'e yalnızca hangi oyunumuzdan açıldığını söyler. Oyun istatistiklerine izin verdiyseniz oyun, "Oyun istatistikleri" bölümünde anlatıldığı gibi listenin açıldığını ve hangi oyuna dokunulduğunu sayar. Mağazada yaptıklarınız Google'ın veya Apple'ın gizlilik politikasına tabidir.
+Puanlama penceresi ve diğer oyunlarımız: Oyun, yüklendiği mağazadan (Google Play veya App Store) mağazanın kendi puanlama penceresini göstermesini isteyebilir. Ana menüdeki "Puan ver" düğmesi oyunun mağaza sayfasını açar (iPhone ve iPad'de yorum yazabileceğiniz App Store sayfasını). Android'de ana menüde ve Ayarlar'da diğer oyunlarımız, Google Play sayfalarına giden bir bağlantıyla listelenir; iPhone ve iPad'de liste yalnızca App Store'da bulunan oyunlarımız için, App Store sayfalarına giden bağlantıyla görünür. Bağlantıya dokunmak mağazayı açar. İkisi için de bizden veri gitmez; Android'de bağlantı Google Play'e yalnızca hangi oyunumuzdan açıldığını söyler. Oyun istatistiklerine izin verdiyseniz oyun, "Oyun istatistikleri" bölümünde anlatıldığı gibi listenin açıldığını ve hangi oyuna dokunulduğunu sayar. Mağazada yaptıklarınız Google'ın veya Apple'ın gizlilik politikasına tabidir.
 
 
 6. Veriler ne kadar saklanır
@@ -149,7 +149,7 @@ Yaşadığınız yere göre (örneğin GDPR, Birleşik Krallık GDPR'ı veya 669
 
 8. İzinler
 
-Android: internet erişimi (çökme raporları, oyun ayarları, istatistikler, reklamlar), titreşim (Ayarlar'dan kapatabileceğiniz kısa geri bildirim darbeleri), bildirimler (Android 13 ve sonrasında; yalnızca oyunun günlük hatırlatmasına evet derseniz, aşağıya bakın), reklam kimliği (reklamlar ve, "Oyun istatistikleri" bölümünde anlatıldığı gibi izninizle, kendi reklamlarımızın ölçümü) ve faturalandırma (Google Play üzerinden satın alımlar).
+Android: internet erişimi (çökme raporları, istatistikler, reklamlar), titreşim (Ayarlar'dan kapatabileceğiniz kısa geri bildirim darbeleri), bildirimler (Android 13 ve sonrasında; yalnızca oyunun günlük hatırlatmasına evet derseniz, aşağıya bakın), reklam kimliği (reklamlar ve, "Oyun istatistikleri" bölümünde anlatıldığı gibi izninizle, kendi reklamlarımızın ölçümü) ve faturalandırma (Google Play üzerinden satın alımlar).
 
 iPhone ve iPad: oyun açılırken hiçbir izin istemez. Apple'ın izleme izni yalnızca "Reklamlar" bölümünde anlatıldığı şekilde sorulur. Satın alımlar App Store üzerinden yapılır. Oyun kamera, mikrofon, fotoğraflar, konum veya kişiler kullanmaz.
 
