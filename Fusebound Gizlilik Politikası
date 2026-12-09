@@ -1,6 +1,6 @@
 Privacy Policy — Fusebound
 
-Last updated: 8 December 2026
+Last updated: 9 December 2026
 
 CodingTech Studio, Başakşehir / İstanbul ("we", "us") makes the game Fusebound ("the game"). This policy explains what data the game uses, why, and your choices. Contact: codingtechstudio@gmail.com
 
@@ -22,10 +22,6 @@ CodingTech Studio, Başakşehir / İstanbul ("we", "us") makes the game Fuseboun
   Purpose: show ads (a banner at the bottom of the main menu and the play screens, short full-screen ads between fights and optional rewarded videos); personalise them only if you agree.
   Legal basis: your consent (collected through Google's consent tool; on iOS also Apple's App Tracking Transparency).
   Kept for: according to Google's policies (see section 4).
-- Remote configuration requests (Firebase installation ID).
-  Purpose: adjust game balance (revive health, rewards) without an app update.
-  Legal basis: legitimate interest in a balanced game (GDPR Art. 6(1)(f); KVKK Art. 5(2)(f)).
-  Kept for: according to Google's Firebase terms.
 - Purchases (only if you buy something in the game).
   Payment is handled by Google Play or the Apple App Store under your store account; we never receive your card, bank or account details. The store tells the game that the purchase was completed, and the game stores on your phone that you own the item. If you agreed to analytics, an event saying that a purchase of that item was started, completed or not completed is recorded with your other gameplay events (no payment details).
   On iPhone and iPad the purchase is made in the App Store's own window and handled by Apple; "Restore purchases" in the ad-free pack window (the "Remove ads" button on the home screen) asks the App Store again for a pack you already bought, for example on a new device.
@@ -51,7 +47,7 @@ We do not sell your personal data and do not use it for automated decisions with
 The game shows ads that play by themselves and ads you choose. Ads that play by themselves: once you have finished the guided tutorial fights, a small banner may appear at the bottom of the screen on the main menu, on the other menu screens and during fights; the game moves its buttons and cards above it so that it covers nothing. It does not appear on reward or revive screens or while a window is open. The main menu comes before the privacy question: there the banner appears only if you have already answered that question on an earlier launch, and it is non-personalised until the game has confirmed your answer. After some progress in the game, a short full-screen ad may now and then appear between fights (after you have taken a fight's reward, or when you leave the run-end screen for home). How often depends only on your progress in the game (at most one every two won fights and at least a minute and a half apart, a few per session and per day), never on the date. The short ads never appear during a fight, in your first run or while a window is open. Ads you choose: rewarded videos play only when you choose to watch one (for example to revive once in a run or to reroll a card reward). If you decline personalised ads, Google may still show non-personalised ads, which use limited data such as approximate location (from your IP address) and the current app. On iPhone and iPad, Google can read your device's advertising identifier (IDFA) only if you allow it in Apple's own permission window ("Allow Tracking"). The game shows that window only as part of your choice for personalised ads: right after you tap Accept on the game's privacy screen (also later from Privacy options on the home screen), or, where Google's consent form is shown (the European Economic Area, the United Kingdom and Switzerland), after you agree to personalised ads in that form, at a calm moment once you have finished the tutorial. It is never shown at the first launch otherwise. If you do not allow it, or did not accept personalised ads, the game requests only non-personalised ads and works the same. You can change the permission at any time in your device's Settings > Privacy & Security > Tracking. On iPhone and iPad the play statistics are never used for advertising. The optional one-time ad-free pack removes the banner and the ads between fights, and gives the same rewards without a video. If you have bought anything in the game, you do not see ads between fights.
 
 4. Service providers and international transfers
-- Google LLC / Google Ireland Limited: Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Google Mobile Ads (AdMob) and the User Messaging Platform (consent). See https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites
+- Google LLC / Google Ireland Limited: Firebase Analytics, Firebase Crashlytics, Google Mobile Ads (AdMob) and the User Messaging Platform (consent). See https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites
 - Apple Inc. and Google LLC: app stores.
 
 Some providers process data outside your country, including in the United States. For transfers from the EU/UK we rely on the EU–US Data Privacy Framework where the provider is certified, or on Standard Contractual Clauses. For transfers from Türkiye we rely on the safeguards set out in Article 9 of the Turkish Personal Data Protection Law (KVKK).
@@ -81,7 +77,7 @@ CodingTech Studio · Başakşehir / İstanbul · codingtechstudio@gmail.com
 
 Gizlilik Politikası — Fusebound
 
-Son güncelleme: 8 Aralık 2026
+Son güncelleme: 9 Aralık 2026
 
 Fusebound oyunu ("oyun") CodingTech Studio, Başakşehir / İstanbul ("biz") tarafından geliştirilir. Bu politika, oyunun hangi verileri neden kullandığını ve seçeneklerinizi açıklar. İletişim: codingtechstudio@gmail.com
 
@@ -103,10 +99,6 @@ Fusebound oyunu ("oyun") CodingTech Studio, Başakşehir / İstanbul ("biz") tar
   Amaç: reklam göstermek (ana menüde ve oyun ekranlarında altta banner, savaş aralarında kısa tam ekran reklamlar ve isteğe bağlı ödüllü videolar); yalnızca onay verirseniz kişiselleştirmek.
   Hukuki sebep: açık rızanız (Google'ın onay aracıyla; iOS'ta ayrıca Apple'ın Uygulama Takip Şeffaflığı izniyle).
   Saklama: Google'ın politikalarına göre (bkz. bölüm 4).
-- Uzaktan yapılandırma istekleri (Firebase kurulum kimliği).
-  Amaç: güncelleme gerekmeden oyun dengesini (canlanma canı, ödül) ayarlamak.
-  Hukuki sebep: dengeli bir oyundaki meşru menfaat (KVKK m.5/2-f; GDPR m.6/1-f).
-  Saklama: Google Firebase koşullarına göre.
 - Satın alımlar (yalnızca oyunda bir şey satın alırsanız).
   Ödeme, mağaza hesabınız üzerinden Google Play veya Apple App Store tarafından alınır; kart, banka veya hesap bilgileriniz bize hiçbir zaman gelmez. Mağaza, satın almanın tamamlandığını oyuna bildirir; oyun da ürünün sizde olduğunu telefonunuzda saklar. Analitiğe onay verdiyseniz, o ürün için satın almanın başladığını, tamamlandığını veya tamamlanmadığını söyleyen bir olay diğer oynanış olaylarınızla birlikte kaydedilir (ödeme bilgisi içermez).
   iPhone ve iPad'de satın alma App Store'un kendi penceresinde yapılır ve Apple tarafından yürütülür; reklamsız paket penceresindeki (ana ekrandaki "Reklamları kaldır" düğmesi) "Satın alımları geri yükle", daha önce aldığınız paketi örneğin yeni bir cihazda App Store'a yeniden sorar.
@@ -132,7 +124,7 @@ Kişisel verilerinizi satmayız ve hukuki sonuç doğuran otomatik kararlarda ku
 Oyunda kendiliğinden çıkan reklamlar ve sizin seçtiğiniz reklamlar vardır. Kendiliğinden çıkanlar: yönlendirmeli öğretici savaşları bitirdikten sonra ana menüde, diğer menü ekranlarında ve savaş sırasında ekranın altında küçük bir banner görünebilir; oyun düğmelerini ve kartları onun üstüne taşır, böylece banner hiçbir şeyi örtmez. Ödül ve canlanma ekranlarında ve bir pencere açıkken görünmez. Ana menü gizlilik sorusundan önce gelir: orada banner yalnızca bu soruyu daha önceki bir açılışta cevapladıysanız görünür ve oyun cevabınızı doğrulayana kadar kişiselleştirilmemiştir. Oyunda belli bir ilerlemeden sonra savaş aralarında ara sıra tam ekran kısa bir reklam da çıkabilir (bir savaşın ödülünü aldıktan sonra ya da koşu sonu ekranından ana ekrana dönerken). Sıklığı yalnızca oyundaki ilerlemenize bağlıdır (en çok iki kazanılan savaşta bir ve en az bir buçuk dakika arayla, oturum ve gün başına birkaç tane), tarihe hiç bağlı değildir. Kısa reklamlar savaş sırasında, ilk koşunuzda ve bir pencere açıkken hiçbir zaman görünmez. Sizin seçtikleriniz: ödüllü videolar yalnızca siz izlemeyi seçtiğinizde (örneğin koşuda bir kez canlanmak ya da kart ödülünü yeniden çekmek için) oynatılır. Kişiselleştirilmiş reklamı reddederseniz Google, yaklaşık konum (IP adresinden) ve kullanılan uygulama gibi sınırlı verilerle kişiselleştirilmemiş reklam gösterebilir. iPhone ve iPad'de Google, cihazınızın reklam kimliğini (IDFA) yalnızca Apple'ın kendi izin penceresinde ("İzlemeye İzin Ver") izin verirseniz okuyabilir. Oyun bu pencereyi yalnızca kişiselleştirilmiş reklam seçiminizin parçası olarak gösterir: oyunun gizlilik ekranında Kabul et'e dokunduğunuz anda (sonradan ana ekrandaki Gizlilik seçenekleri'nden de) ya da Google'ın onay formunun gösterildiği yerlerde (Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre) o formda kişiselleştirilmiş reklamı kabul ettikten sonra, öğreticiyi bitirdiğinizde sakin bir anda. Bunun dışında ilk açılışta hiçbir zaman gösterilmez. İzin vermezseniz ya da kişiselleştirilmiş reklamı kabul etmediyseniz oyun yalnızca kişiselleştirilmemiş reklam ister ve aynı şekilde çalışır. İzni dilediğiniz zaman cihazınızın Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirebilirsiniz. iPhone ve iPad'de oyun istatistikleri hiçbir zaman reklam için kullanılmaz. İsteğe bağlı, tek seferlik reklamsız paket banner'ı ve savaş aralarındaki reklamları kaldırır, aynı ödülleri video izlemeden verir. Oyunda herhangi bir satın alma yaptıysanız savaş aralarında reklam görmezsiniz.
 
 4. Hizmet sağlayıcılar ve yurt dışına aktarım
-- Google LLC / Google Ireland Limited: Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Google Mobile Ads (AdMob) ve Kullanıcı Mesajlaşma Platformu (onay). Bkz. https://policies.google.com/privacy ve https://policies.google.com/technologies/partner-sites
+- Google LLC / Google Ireland Limited: Firebase Analytics, Firebase Crashlytics, Google Mobile Ads (AdMob) ve Kullanıcı Mesajlaşma Platformu (onay). Bkz. https://policies.google.com/privacy ve https://policies.google.com/technologies/partner-sites
 - Apple Inc. ve Google LLC: uygulama mağazaları.
 
 Bazı sağlayıcılar verileri ABD dahil yurt dışında işler. AB/Birleşik Krallık'tan aktarımlarda, sağlayıcı sertifikalıysa AB–ABD Veri Gizliliği Çerçevesi'ne, değilse Standart Sözleşme Hükümleri'ne dayanırız. Türkiye'den aktarımlarda 6698 sayılı KVKK'nın 9. maddesindeki güvencelere dayanırız.

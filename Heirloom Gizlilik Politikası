@@ -1,6 +1,6 @@
 Privacy Policy — Heirloom: Merge & Restore
 
-Last updated: 6 December 2026
+Last updated: 9 December 2026
 
 CodingTech Studio, Başakşehir / İstanbul ("we", "us") makes the game Heirloom: Merge & Restore ("the game"). This policy explains what data the game uses, why, and your choices. Contact: codingtechstudio@gmail.com
 
@@ -22,10 +22,6 @@ CodingTech Studio, Başakşehir / İstanbul ("we", "us") makes the game Heirloom
   Purpose: show ads (a banner at the bottom of the screen on the main menu, while you play on the merge board or browse the Mansion or Album panel, short full-screen ads at breaks, and optional rewarded videos); personalise them only if you agree. On Android outside the EEA, the United Kingdom and Switzerland, if you allowed play statistics, Google may also associate those statistics with the advertising ID to measure our own advertising for this game (below).
   Legal basis: your consent (collected through Google's consent tool; on iOS also Apple's App Tracking Transparency).
   Kept for: according to Google's policies (see section 4).
-- Remote configuration requests (Firebase installation ID).
-  Purpose: adjust game balance (prices, timings, event dates) without an app update.
-  Legal basis: legitimate interest in a balanced game (GDPR Art. 6(1)(f); KVKK Art. 5(2)(f)).
-  Kept for: according to Google's Firebase terms.
 - Your consent choices.
   Purpose: prove and respect your choice.
   Legal basis: legal obligation.
@@ -50,7 +46,7 @@ We do not sell your personal data and do not use it for automated decisions with
 The game shows three kinds of ads. A small banner may appear at the bottom of the screen once you have finished the tutorial: on the main menu, while you play on the merge board or while the Mansion or the Album panel is open; the menu and the board move up so the banner never covers the game's buttons, and the banner is hidden while a window, a story or a full-screen ad is open. On the main menu it appears only if you have already made your privacy choice on an earlier visit, and it uses only non-personalised ads until the game has confirmed that choice. A short full-screen ad (interstitial) may appear at a natural break, such as after you hand in an order, finish a room or open the Mansion; never while you are moving items on the board, during the tutorial or a story, or right after a purchase. Interstitials start only after a few minutes of play and a few handed-in orders (never on a date), come at most once every few minutes of play and only after you have handed in a new order, and are limited in number per session and per day. If you have ever bought anything in the game, you will not see interstitials. Rewarded videos play only when you choose to watch one (for example to refill energy). If you decline personalised ads, Google may still show non-personalised ads, which use limited data such as approximate location (from your IP address) and the current app. On iPhone and iPad, Google can read your device's advertising identifier only if you allow it in Apple's own permission window ("Allow Tracking"). The game shows that window only as part of your choice for personalised ads: right after you tap Accept on the game's consent screen (also later from Settings → Privacy options), or, where Google's consent form is shown (the European Economic Area, the United Kingdom and Switzerland), after you agree to personalised ads in that form, once you have finished the tutorial. If you do not allow it, or did not accept personalised ads, the game requests only non-personalised ads and works the same. You can change the permission at any time in your device's Settings > Privacy & Security > Tracking. On iPhone and iPad the play statistics are never used for advertising.
 
 4. Service providers and international transfers
-- Google LLC / Google Ireland Limited: Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Google Mobile Ads (AdMob), the User Messaging Platform (consent), and Google Ads, linked to Firebase Analytics, to measure our own advertising for this game (Android only, outside the EEA, the United Kingdom and Switzerland, and only with your permission). See https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites
+- Google LLC / Google Ireland Limited: Firebase Analytics, Firebase Crashlytics, Google Mobile Ads (AdMob), the User Messaging Platform (consent), and Google Ads, linked to Firebase Analytics, to measure our own advertising for this game (Android only, outside the EEA, the United Kingdom and Switzerland, and only with your permission). See https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites
 - Apple Inc. and Google LLC: app stores and in-app purchases.
 
 Some providers process data outside your country, including in the United States. For transfers from the EU/UK we rely on the EU–US Data Privacy Framework where the provider is certified, or on Standard Contractual Clauses. For transfers from Türkiye we rely on the safeguards set out in Article 9 of the Turkish Personal Data Protection Law (KVKK).
@@ -80,7 +76,7 @@ CodingTech Studio · Başakşehir / İstanbul · codingtechstudio@gmail.com
 
 Gizlilik Politikası — Heirloom: Merge & Restore
 
-Son güncelleme: 6 Aralık 2026
+Son güncelleme: 9 Aralık 2026
 
 Heirloom: Merge & Restore oyunu ("oyun") CodingTech Studio, Başakşehir / İstanbul ("biz") tarafından geliştirilir. Bu politika, oyunun hangi verileri neden kullandığını ve seçeneklerinizi açıklar. İletişim: codingtechstudio@gmail.com
 
@@ -102,10 +98,6 @@ Heirloom: Merge & Restore oyunu ("oyun") CodingTech Studio, Başakşehir / İsta
   Amaç: reklam göstermek (ana menüde, oyun tahtasında ya da Konak veya Albüm paneli açıkken ekranın altında banner, molalarda kısa tam ekran reklam ve isteğe bağlı ödüllü videolar); yalnızca onay verirseniz kişiselleştirmek. Android'de, AEA, Birleşik Krallık ve İsviçre dışında, oyun istatistiklerine izin verdiyseniz Google, bu oyun için verdiğimiz kendi reklamlarımızı ölçmek üzere istatistikleri reklam kimliğiyle ilişkilendirebilir (aşağıda).
   Hukuki sebep: açık rızanız (Google'ın onay aracıyla; iOS'ta ayrıca Apple'ın Uygulama Takip Şeffaflığı izniyle).
   Saklama: Google'ın politikalarına göre (bkz. bölüm 4).
-- Uzaktan yapılandırma istekleri (Firebase kurulum kimliği).
-  Amaç: güncelleme gerekmeden oyun dengesini (fiyat, süre, etkinlik tarihi) ayarlamak.
-  Hukuki sebep: dengeli bir oyundaki meşru menfaat (KVKK m.5/2-f; GDPR m.6/1-f).
-  Saklama: Google Firebase koşullarına göre.
 - Onay tercihleriniz.
   Amaç: tercihinizi ispat etmek ve uygulamak.
   Hukuki sebep: hukuki yükümlülük.
@@ -130,7 +122,7 @@ Kişisel verilerinizi satmayız ve hukuki sonuç doğuran otomatik kararlarda ku
 Oyunda üç tür reklam vardır. Öğreticiyi bitirdikten sonra ana menüde, oyun tahtasında oynarken ya da Konak veya Albüm paneli açıkken ekranın altında küçük bir banner görünebilir; menü ve tahta yukarı kayar, böylece banner oyunun düğmelerinin üstünü hiçbir zaman kapatmaz. Ana menüde banner yalnızca gizlilik seçiminizi daha önceki bir açılışta yaptıysanız görünür ve oyun bu seçimi doğrulayana kadar yalnızca kişiselleştirilmemiş reklam ister. Bir pencere, hikâye ya da tam ekran reklam açıkken banner gizlenir. Doğal bir molada (bir siparişi teslim ettikten, bir odayı bitirdikten ya da Konak'ı açtıktan sonra) kısa bir tam ekran reklam (geçiş reklamı) çıkabilir; tahtada eşya taşırken, öğretici ya da hikâye sırasında ve bir satın almanın hemen ardından hiçbir zaman çıkmaz. Geçiş reklamları yalnızca birkaç dakika oynayıp birkaç sipariş teslim ettikten sonra başlar (bir tarihe bağlı değildir), en fazla birkaç dakikalık oyunda bir ve yalnızca yeni bir sipariş teslim ettikten sonra çıkar; oturum ve gün başına sayısı sınırlıdır. Oyunda bir kez bile satın alma yaptıysanız geçiş reklamı görmezsiniz. Ödüllü videolar yalnızca siz izlemeyi seçtiğinizde (örneğin enerji doldurmak için) oynatılır. Kişiselleştirilmiş reklamı reddederseniz Google, yaklaşık konum (IP adresinden) ve kullanılan uygulama gibi sınırlı verilerle kişiselleştirilmemiş reklam gösterebilir. iPhone ve iPad'de Google, cihazınızın reklam kimliğini yalnızca Apple'ın kendi izin penceresinde ("İzlemeye İzin Ver") izin verirseniz okuyabilir. Oyun bu pencereyi yalnızca kişiselleştirilmiş reklam seçiminizin parçası olarak gösterir: oyunun onay ekranında Kabul et'e dokunduğunuz anda (sonradan Ayarlar → Gizlilik seçenekleri'nden de) ya da Google'ın onay formunun gösterildiği yerlerde (Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre) o formda kişiselleştirilmiş reklamı kabul ettikten sonra, öğreticiyi bitirmiş olmanız koşuluyla. İzin vermezseniz ya da kişiselleştirilmiş reklamı kabul etmediyseniz oyun yalnızca kişiselleştirilmemiş reklam ister ve aynı şekilde çalışır. İzni dilediğiniz zaman cihazınızın Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirebilirsiniz. iPhone ve iPad'de oyun istatistikleri hiçbir zaman reklam için kullanılmaz.
 
 4. Hizmet sağlayıcılar ve yurt dışına aktarım
-- Google LLC / Google Ireland Limited: Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Google Mobile Ads (AdMob), Kullanıcı Mesajlaşma Platformu (onay) ve yalnız Android'de, AEA, Birleşik Krallık ve İsviçre dışında ve yalnız izninizle, bu oyun için verdiğimiz kendi reklamlarımızı ölçmek üzere Firebase Analytics'e bağlı Google Ads. Bkz. https://policies.google.com/privacy ve https://policies.google.com/technologies/partner-sites
+- Google LLC / Google Ireland Limited: Firebase Analytics, Firebase Crashlytics, Google Mobile Ads (AdMob), Kullanıcı Mesajlaşma Platformu (onay) ve yalnız Android'de, AEA, Birleşik Krallık ve İsviçre dışında ve yalnız izninizle, bu oyun için verdiğimiz kendi reklamlarımızı ölçmek üzere Firebase Analytics'e bağlı Google Ads. Bkz. https://policies.google.com/privacy ve https://policies.google.com/technologies/partner-sites
 - Apple Inc. ve Google LLC: uygulama mağazaları ve uygulama içi satın alma.
 
 Bazı sağlayıcılar verileri ABD dahil yurt dışında işler. AB/Birleşik Krallık'tan aktarımlarda, sağlayıcı sertifikalıysa AB–ABD Veri Gizliliği Çerçevesi'ne, değilse Standart Sözleşme Hükümleri'ne dayanırız. Türkiye'den aktarımlarda 6698 sayılı KVKK'nın 9. maddesindeki güvencelere dayanırız.
