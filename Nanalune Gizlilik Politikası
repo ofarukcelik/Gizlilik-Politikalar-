@@ -7,7 +7,7 @@ Nanalune is a game by CodingTech Studio, Başakşehir / İstanbul, Türkiye. Con
 Your progress and settings (levels, rooms, album, choices) are saved only on your device. We have no accounts and no server of our own.
 
 2. Ads (Google AdMob)
-The game is free and shows ads from Google AdMob: videos only when you choose to watch one (for double coins, to continue a level, for a helper or for coins in the shop), and from level 10 a short ad between levels now and then. There is no banner. Anyone who has bought anything sees no ads between levels. AdMob uses your device's advertising ID, IP address (for a rough location), device and app information and ad interactions to show, limit and measure ads and to prevent fraud.
+The game is free and shows ads from Google AdMob: videos only when you choose to watch one (for double coins, to continue a level, for a helper or for coins in the shop), from level 6 a banner below the game, and from level 11 a short ad between levels now and then. AdMob uses your device's advertising ID, IP address (for a rough location), device and app information and ad interactions to show, limit and measure ads and to prevent fraud.
 In the European Economic Area, the United Kingdom and Switzerland, Google's consent form asks you first. Elsewhere the game asks whether ads may be chosen for your interests. Without that permission, only non-personalised ads are requested. On iPhone and iPad, Apple's tracking permission is needed as well. You can change your choice at any time in Settings → Ad privacy choices, and you can reset or delete the advertising ID in your device settings.
 Google's policy: https://policies.google.com/technologies/partner-sites
 
@@ -17,8 +17,8 @@ Only if you allow it (the game asks once, and you can change it in Settings → 
 4. Crash reports (Google Firebase Crashlytics)
 To fix errors, Crashlytics sends a report when the game crashes: device model, system version, app version and the technical details of the error, with a random installation ID. This runs from launch because the game cannot be kept working without it (legitimate interest). Reports are kept for 90 days.
 
-5. Purchases (Google Play, App Store)
-Purchases are optional and handled by the store; we never see your payment details. The game keeps only which products you own, on your device. Nothing random is sold.
+5. Purchases
+The game has no in-app purchases and asks for no payment details.
 
 6. Children
 Nanalune is not directed at children and is not part of a children's programme. Ads are limited to content rated PG.
@@ -42,7 +42,7 @@ Nanalune, CodingTech Studio'nun (Başakşehir / İstanbul, Türkiye) bir oyunudu
 İlerlemen ve ayarların (bölümler, odalar, albüm, seçimlerin) yalnızca cihazında saklanır. Hesap sistemi ve kendi sunucumuz yoktur.
 
 2. Reklamlar (Google AdMob)
-Oyun ücretsizdir ve Google AdMob reklamları gösterir: videolar yalnızca sen izlemeyi seçtiğinde (iki kat düğme, bölüme devam, bir yardımcı ya da dükkândaki düğmeler için), 10. bölümden sonra da bölümler arasında ara sıra kısa bir reklam. Banner yoktur. Herhangi bir satın alma yapan kişi bölümler arasında reklam görmez. AdMob, reklamları göstermek, sınırlamak, ölçmek ve dolandırıcılığı önlemek için cihazının reklam kimliğini, IP adresini (yaklaşık konum için), cihaz ve uygulama bilgilerini ve reklam etkileşimlerini kullanır.
+Oyun ücretsizdir ve Google AdMob reklamları gösterir: videolar yalnızca sen izlemeyi seçtiğinde (iki kat düğme, bölüme devam, bir yardımcı ya da dükkândaki düğmeler için), 6. bölümden itibaren oyunun altında bir banner, 11. bölümden itibaren de bölümler arasında ara sıra kısa bir reklam. AdMob, reklamları göstermek, sınırlamak, ölçmek ve dolandırıcılığı önlemek için cihazının reklam kimliğini, IP adresini (yaklaşık konum için), cihaz ve uygulama bilgilerini ve reklam etkileşimlerini kullanır.
 Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de önce Google'ın izin formu sorar. Diğer yerlerde oyun, reklamların ilgi alanlarına göre seçilip seçilemeyeceğini sorar. İzin vermezsen yalnızca kişiselleştirilmemiş reklamlar istenir. iPhone ve iPad'de ayrıca Apple'ın izleme izni gerekir. Seçimini Ayarlar → Reklam gizlilik seçimleri'nden istediğin zaman değiştirebilir, reklam kimliğini cihaz ayarlarından sıfırlayabilir ya da silebilirsin.
 Google'ın politikası: https://policies.google.com/technologies/partner-sites
 
@@ -52,8 +52,8 @@ Yalnızca izin verirsen (oyun bir kez sorar, Ayarlar → Oyun istatistiklerini p
 4. Çökme raporları (Google Firebase Crashlytics)
 Hataları düzeltmek için oyun çöktüğünde Crashlytics bir rapor gönderir: cihaz modeli, sistem sürümü, uygulama sürümü ve hatanın teknik ayrıntıları, rastgele bir kurulum kimliğiyle. Oyunu çalışır tutmak için gerekli olduğundan açılıştan itibaren çalışır (meşru menfaat). Raporlar 90 gün saklanır.
 
-5. Satın almalar (Google Play, App Store)
-Satın almalar isteğe bağlıdır ve mağaza üzerinden yapılır; ödeme bilgilerini hiçbir zaman görmeyiz. Oyun yalnızca hangi ürünlere sahip olduğunu, cihazında saklar. Rastgele içerik satılmaz.
+5. Satın almalar
+Oyunda uygulama içi satın alma yoktur ve hiçbir ödeme bilgisi istenmez.
 
 6. Çocuklar
 Nanalune çocuklara yönelik değildir ve bir çocuk programına dahil değildir. Reklamlar PG seviyesindeki içerikle sınırlıdır.
