@@ -1,6 +1,6 @@
 Yumcarta - Privacy Policy
 
-Last updated: 8 December 2026
+Last updated: 24 December 2026
 
 Yumcarta is a mobile street-food cooking game made by CodingTech Studio, Başakşehir / İstanbul, Türkiye ("we").
 Contact: codingtechstudio@gmail.com
@@ -14,7 +14,7 @@ Your progress, coins, gems, stars, stalls, staff, branches, boosters and setting
 
 Daily reminder: if you say yes to the game's question (or switch on Settings > Daily reminder), the game sets one local notification on your device for the day after you last played. It is created and shown by your phone; nothing is sent to us or to anyone else. You can switch it off in Settings or in your phone's settings.
 
-More games: Settings > More games from us lists our other games. A tap opens their page in Google Play; the game sends nothing itself.
+More games: Settings > More games from us lists our other games. A tap opens their page in Google Play; on iPhone and iPad the list shows only our games that are on the App Store and a tap opens their App Store page. The game sends nothing itself.
 
 
 2. Ads
@@ -23,7 +23,9 @@ The game shows ads through Google AdMob: videos you choose to watch for a reward
 
 In the European Economic Area, the United Kingdom and Switzerland, a consent form from Google asks for your choice before any ad is requested. Elsewhere the game asks with its own window ("Allow" / "Don't allow"). Without your consent to personalised ads, only non-personalised ads are requested. You can reopen your choice at any time under Settings > Privacy. You can also reset or delete the advertising identifier in your device settings.
 
-"Remove ads" in the shop turns off the full-screen ads; videos for rewards stay available if you want them.
+On iPhone and iPad, Google can read your device's advertising identifier (IDFA) only if you allow it in Apple's own permission window ("Allow Tracking"). The game never shows that window when it starts. It shows it only as part of your choice for personalised ads: right after you tap "Allow" in the game's own privacy window (also later from Settings > Privacy), or, where Google's consent form is shown (the European Economic Area, the United Kingdom and Switzerland), after you agree in that form, once you have won a shift and are back on the home screen. Personalised ads are requested only if you said yes in the game or in Google's form and also allowed tracking in Apple's window; otherwise only non-personalised ads are requested and the game works the same. You can change the permission at any time in your device's Settings > Privacy & Security > Tracking.
+
+On Android, "Remove ads" in the shop turns off the full-screen ads; videos for rewards stay available if you want them.
 
 How Google uses data from apps that use its services: https://policies.google.com/technologies/partner-sites
 
@@ -35,7 +37,7 @@ Outside the European Economic Area, the United Kingdom and Switzerland, and only
 
 4. Purchases
 
-If you buy something in the shop, the payment is handled entirely by Google Play (or the App Store). We never see your card or payment details. The game only learns from the store which product was bought and keeps the transaction identifier on your device so that a product is delivered once. "Restore purchases" in the shop asks the store again which one-time products your store account owns.
+The iPhone and iPad version has no in-app purchases. On Android, if you buy something in the shop, the payment is handled entirely by Google Play, in its own window and under its own privacy policy. We never see your card or payment details. The game only learns from Google Play which product was bought and keeps the transaction identifier on your device so that a product is delivered once. "Restore purchases" in the shop asks Google Play again which one-time products your account owns.
 
 
 5. Who receives data
@@ -55,7 +57,7 @@ Depending on where you live (for example under the GDPR, the UK GDPR or the Turk
 
 8. Permissions
 
-Internet access and network state (ads, play statistics, purchases), the advertising identifier (ads), billing (purchases through Google Play), vibration (short feedback pulses you can switch off in Settings) and, on Android 13 and later, notifications (the daily reminder, asked only after you say yes in the game).
+On Android: internet access and network state (ads, play statistics, purchases), the advertising identifier (ads), billing (purchases through Google Play), vibration (short feedback pulses you can switch off in Settings) and, on Android 13 and later, notifications (the daily reminder, asked only after you say yes in the game). On iPhone and iPad the game asks for no permission when it starts; it may ask for Apple's tracking permission as described in section 2 and, only after you say yes to the daily reminder, for notifications. Vibration needs no permission there.
 
 
 9. Changes
@@ -68,7 +70,7 @@ If this policy changes, the date at the top changes and the new text is publishe
 
 Yumcarta - Gizlilik Politikası
 
-Son güncelleme: 8 Aralık 2026
+Son güncelleme: 24 Aralık 2026
 
 Yumcarta, CodingTech Studio (Başakşehir / İstanbul, Türkiye) tarafından yapılan bir mobil sokak lezzetleri pişirme oyunudur ("biz").
 İletişim: codingtechstudio@gmail.com
@@ -82,7 +84,7 @@ Yumcarta yetişkinler için yapılmıştır. Çocuklara yönelik değildir ve bi
 
 Günlük hatırlatma: oyunun sorusuna evet derseniz (veya Ayarlar > Günlük hatırlatma'yı açarsanız) oyun, son oynadığınız günün ertesi günü için cihazınızda tek bir yerel bildirim kurar. Bildirimi telefonunuz oluşturur ve gösterir; bize ya da başka birine hiçbir şey gönderilmez. Ayarlar'dan veya telefonunuzun ayarlarından kapatabilirsiniz.
 
-Diğer oyunlarımız: Ayarlar > Diğer oyunlarımız, öteki oyunlarımızı listeler. Dokunduğunuzda sayfası Google Play'de açılır; oyunun kendisi hiçbir şey göndermez.
+Diğer oyunlarımız: Ayarlar > Diğer oyunlarımız, öteki oyunlarımızı listeler. Dokunduğunuzda sayfası Google Play'de açılır; iPhone ve iPad'de liste yalnızca App Store'da bulunan oyunlarımızı gösterir ve dokunduğunuzda App Store sayfası açılır. Oyunun kendisi hiçbir şey göndermez.
 
 
 2. Reklamlar
@@ -91,7 +93,9 @@ Oyun, Google AdMob aracılığıyla reklam gösterir: ödül karşılığında (
 
 Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de, herhangi bir reklam istenmeden önce Google'ın rıza formu seçiminizi sorar. Diğer yerlerde oyun kendi penceresiyle sorar ("İzin ver" / "İzin verme"). Kişiselleştirilmiş reklamlara rızanız yoksa yalnızca kişiselleştirilmemiş reklam istenir. Seçiminizi istediğiniz zaman Ayarlar > Gizlilik bölümünden yeniden açabilirsiniz. Reklam kimliğini cihaz ayarlarınızdan sıfırlayabilir veya silebilirsiniz.
 
-Mağazadaki "Reklamları kaldır" tam ekran reklamları kapatır; ödüllü videolar isterseniz kullanılabilir kalır.
+iPhone ve iPad'de Google, cihazınızın reklam kimliğini (IDFA) yalnızca Apple'ın kendi izin penceresinde ("İzlemeye İzin Ver") izin verirseniz okuyabilir. Oyun bu pencereyi açılırken hiçbir zaman göstermez. Yalnızca kişiselleştirilmiş reklam seçiminizin parçası olarak gösterir: oyunun kendi gizlilik penceresinde "İzin ver"e dokunduğunuz anda (sonradan Ayarlar > Gizlilik bölümünden de) ya da Google'ın rıza formunun gösterildiği yerlerde (Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre) o formda kabul ettikten sonra, bir vardiya kazanıp ana ekrana döndüğünüzde. Kişiselleştirilmiş reklam yalnızca oyunda ya da Google'ın formunda evet dediyseniz ve Apple'ın penceresinde de izlemeye izin verdiyseniz istenir; aksi halde yalnızca kişiselleştirilmemiş reklam istenir ve oyun aynı şekilde çalışır. İzni dilediğiniz zaman cihazınızın Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirebilirsiniz.
+
+Android'de mağazadaki "Reklamları kaldır" tam ekran reklamları kapatır; ödüllü videolar isterseniz kullanılabilir kalır.
 
 Google'ın, hizmetlerini kullanan uygulamalardan gelen verileri nasıl kullandığı: https://policies.google.com/technologies/partner-sites
 
@@ -103,7 +107,7 @@ Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre dışında ve yalnızca 
 
 4. Satın almalar
 
-Mağazadan bir şey satın alırsanız ödeme tamamen Google Play (veya App Store) tarafından yapılır. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Oyun mağazadan yalnızca hangi ürünün alındığını öğrenir ve bir ürünün bir kez teslim edilmesi için işlem kimliğini cihazınızda saklar. Mağazadaki "Satın alımları geri yükle", mağaza hesabınızın sahip olduğu tek seferlik ürünleri mağazaya yeniden sorar.
+iPhone ve iPad sürümünde uygulama içi satın alma yoktur. Android'de mağazadan bir şey satın alırsanız ödemeyi tamamen Google Play, kendi penceresinde ve kendi gizlilik politikasına göre yürütür. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Oyun Google Play'den yalnızca hangi ürünün alındığını öğrenir ve bir ürünün bir kez teslim edilmesi için işlem kimliğini cihazınızda saklar. Mağazadaki "Satın alımları geri yükle", hesabınızın sahip olduğu tek seferlik ürünleri Google Play'e yeniden sorar.
 
 
 5. Verileri kimler alır
@@ -123,7 +127,7 @@ Yaşadığınız yere göre (örneğin GDPR, Birleşik Krallık GDPR'ı veya 669
 
 8. İzinler
 
-İnternet erişimi ve ağ durumu (reklamlar, oyun istatistikleri, satın almalar), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın almalar), titreşim (Ayarlar'dan kapatabileceğiniz kısa geri bildirim titreşimleri) ve Android 13 ve sonrasında bildirimler (günlük hatırlatma; yalnızca oyunda evet dedikten sonra sorulur).
+Android'de: internet erişimi ve ağ durumu (reklamlar, oyun istatistikleri, satın almalar), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın almalar), titreşim (Ayarlar'dan kapatabileceğiniz kısa geri bildirim titreşimleri) ve Android 13 ve sonrasında bildirimler (günlük hatırlatma; yalnızca oyunda evet dedikten sonra sorulur). iPhone ve iPad'de oyun açılırken hiçbir izin istemez; 2. bölümde anlatılan Apple izleme iznini ve yalnızca günlük hatırlatmaya evet dedikten sonra bildirim iznini isteyebilir. Titreşim orada izin gerektirmez.
 
 
 9. Değişiklikler
