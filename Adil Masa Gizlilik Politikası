@@ -1,6 +1,6 @@
 Adil Masa - Privacy Policy
 
-Last updated: 23 December 2026
+Last updated: 24 December 2026
 
 Adil Masa is a mobile game of okey, 101 okey and backgammon (tavla) against computer players, made by CodingTech Studio, Başakşehir / İstanbul, Türkiye ("we").
 Contact: codingtechstudio@gmail.com
@@ -23,7 +23,7 @@ In the European Economic Area, the United Kingdom and Switzerland, a consent for
 
 On iPhone and iPad, Apple's own question ("Allow Adil Masa to track your activity across other companies' apps and websites?") appears only as part of this choice: right after you choose "Allow" in the game's window or, where Google's form applies, once in the salon after you agreed there. Never at the first start. Without Apple's permission the advertising identifier is not available and only non-personalised ads are requested. You can change that permission at any time in the device settings under Privacy & Security > Tracking.
 
-"Remove ads" in the shop turns off the ads between hands; videos for rewards stay available if you want them.
+On Android, "Remove ads" in the shop turns off the ads between hands; videos for rewards stay available if you want them.
 
 How Google uses data from apps that use its services: https://policies.google.com/technologies/partner-sites
 
@@ -32,7 +32,7 @@ How Google uses data from apps that use its services: https://policies.google.co
 
 Only if you allow it, the game sends play statistics to Google Firebase Analytics. The game asks once, in the salon after you have played a few hands, and not in your first session; "Allow" and "Don't allow" look the same and the game plays the same with either. Your answer about ads does not count as an answer to this question. You can change it at any time under Settings > Play statistics.
 
-With your permission we receive: which game was started and how it ended (won or not, score, kind of finish), the journey and weekly tables played, league and level steps, lokum earned and spent, looks bought or worn, house rules chosen, whether the seal or the replay was opened, whether a video was watched, and which shop product was bought. They carry a random app instance number, your device and app information and an approximate location derived from your IP address; no name, no contact details, no advertising identifier. We use them only to improve the game, never for advertising.
+With your permission we receive: which game was started and how it ended (won or not, score, kind of finish), the journey and weekly tables played, league and level steps, lokum earned and spent, looks bought or worn, house rules chosen, whether the seal or the replay was opened, whether a video was watched and, on Android, which shop product was bought. They carry a random app instance number, your device and app information and an approximate location derived from your IP address; no name, no contact details, no advertising identifier. We use them only to improve the game, never for advertising.
 
 
 4. Crash reports (Google Firebase Crashlytics)
@@ -42,12 +42,14 @@ When the game runs into an error, Firebase Crashlytics sends us a report: device
 
 5. Purchases
 
-If you buy something in the shop (lokum packs, the starter pack, Remove ads or a look set), the payment is handled entirely by the store the game was installed from (Google Play on Android, Apple's App Store on iPhone and iPad), in its own window and under its own privacy policy. We never see your card or payment details. The game only learns from the store which product was bought and keeps the transaction identifier on your device so that a product is delivered once. If you allowed play statistics, the product name and price are part of them. "Restore purchases" in the shop asks the store again which one-time products your store account owns. Nothing you buy changes a deal, a bot or the result of a hand.
+The iPhone and iPad version has no in-app purchases: its shop only takes lokum, which you earn by playing.
+
+On Android, if you buy something in the shop (lokum packs, the starter pack, Remove ads or a look set), the payment is handled entirely by Google Play, in its own window and under its own privacy policy. We never see your card or payment details. The game only learns from the store which product was bought and keeps the transaction identifier on your device so that a product is delivered once. If you allowed play statistics, the product name and price are part of them. "Restore purchases" in the shop asks the store again which one-time products your store account owns. Nothing you buy changes a deal, a bot or the result of a hand.
 
 
 6. Who receives data
 
-Google Ireland Limited / Google LLC, as the provider of AdMob, Firebase and, on Android, Google Play billing; on iPhone and iPad, Apple (Apple Distribution International Ltd. / Apple Inc.) as the provider of the App Store and its purchases. For Firebase, Google processes the data on our behalf. Google may process data on servers outside your country, including the United States; it relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. We do not sell your data and we share it with no one else.
+Google Ireland Limited / Google LLC, as the provider of AdMob, Firebase and, on Android, Google Play billing; on iPhone and iPad, Apple (Apple Distribution International Ltd. / Apple Inc.) as the provider of the App Store. For Firebase, Google processes the data on our behalf. Google may process data on servers outside your country, including the United States; it relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. We do not sell your data and we share it with no one else.
 
 
 7. How long data is kept
@@ -75,7 +77,7 @@ If this policy changes, the date at the top changes and the new text is publishe
 
 Adil Masa - Gizlilik Politikası
 
-Son güncelleme: 23 Aralık 2026
+Son güncelleme: 24 Aralık 2026
 
 Adil Masa, bilgisayar oyunculara karşı okey, 101 okey ve tavla oynanan, CodingTech Studio (Başakşehir / İstanbul, Türkiye) tarafından yapılan bir mobil oyundur ("biz").
 İletişim: codingtechstudio@gmail.com
@@ -98,7 +100,7 @@ Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de, herhangi bir reklam 
 
 iPhone ve iPad'de Apple'ın kendi sorusu (Adil Masa'nın diğer şirketlerin uygulamalarındaki ve web sitelerindeki etkinliğinizi izlemesine izin verilsin mi?) yalnızca bu seçimin parçası olarak çıkar: oyunun penceresinde "İzin ver"i seçtikten hemen sonra veya Google'ın formunun geçerli olduğu yerlerde, orada onay verdikten sonra salonda bir kez. İlk açılışta hiç çıkmaz. Apple'ın izni olmadan reklam kimliği kullanılamaz ve yalnızca kişiselleştirilmemiş reklam istenir. Bu izni cihaz ayarlarında Gizlilik ve Güvenlik > İzleme bölümünden istediğiniz zaman değiştirebilirsiniz.
 
-Mağazadaki "Reklamları kaldır", eller arasındaki reklamları kapatır; ödüllü videolar isterseniz kullanılabilir kalır.
+Android'de mağazadaki "Reklamları kaldır", eller arasındaki reklamları kapatır; ödüllü videolar isterseniz kullanılabilir kalır.
 
 Google'ın, hizmetlerini kullanan uygulamalardan gelen verileri nasıl kullandığı: https://policies.google.com/technologies/partner-sites
 
@@ -107,7 +109,7 @@ Google'ın, hizmetlerini kullanan uygulamalardan gelen verileri nasıl kullandı
 
 Yalnızca izin verirseniz oyun, Google Firebase Analytics'e oyun istatistikleri gönderir. Oyun bunu bir kez, birkaç el oynadıktan sonra salonda sorar, ilk açılışınızda sormaz; "İzin ver" ve "İzin verme" aynı görünür ve iki cevapla da oyun aynı oynanır. Reklamlarla ilgili cevabınız bu soruya verilmiş bir cevap sayılmaz. Seçiminizi istediğiniz zaman Ayarlar > Oyun istatistikleri bölümünden değiştirebilirsiniz.
 
-İzninizle şunları alırız: hangi oyunun başladığı ve nasıl bittiği (kazanılıp kazanılmadığı, puan, bitiş türü), oynanan yolculuk ve hafta masaları, lig ve seviye adımları, kazanılan ve harcanan lokum, alınan veya takılan görünümler, seçilen ev kuralları, mührün veya tekrarın açılıp açılmadığı, bir videonun izlenip izlenmediği ve mağazadan hangi ürünün alındığı. Bunlar rastgele bir uygulama numarası, cihaz ve uygulama bilgisi ve IP adresinizden çıkarılan yaklaşık konumla gelir; ad, iletişim bilgisi ve reklam kimliği yoktur. Yalnızca oyunu geliştirmek için kullanırız, reklam için asla kullanmayız.
+İzninizle şunları alırız: hangi oyunun başladığı ve nasıl bittiği (kazanılıp kazanılmadığı, puan, bitiş türü), oynanan yolculuk ve hafta masaları, lig ve seviye adımları, kazanılan ve harcanan lokum, alınan veya takılan görünümler, seçilen ev kuralları, mührün veya tekrarın açılıp açılmadığı, bir videonun izlenip izlenmediği ve Android'de mağazadan hangi ürünün alındığı. Bunlar rastgele bir uygulama numarası, cihaz ve uygulama bilgisi ve IP adresinizden çıkarılan yaklaşık konumla gelir; ad, iletişim bilgisi ve reklam kimliği yoktur. Yalnızca oyunu geliştirmek için kullanırız, reklam için asla kullanmayız.
 
 
 4. Çökme raporları (Google Firebase Crashlytics)
@@ -117,12 +119,14 @@ Oyun bir hatayla karşılaştığında Firebase Crashlytics bize bir rapor gönd
 
 5. Satın almalar
 
-Mağazadan bir şey satın alırsanız (lokum paketleri, başlangıç paketi, Reklamları kaldır veya bir görünüm seti) ödemeyi tamamen oyunun yüklendiği mağaza (Android'de Google Play, iPhone ve iPad'de Apple App Store), kendi penceresinde ve kendi gizlilik politikasına göre yapar. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Oyun mağazadan yalnızca hangi ürünün alındığını öğrenir ve bir ürünün bir kez teslim edilmesi için işlem kimliğini cihazınızda saklar. Oyun istatistiklerine izin verdiyseniz ürünün adı ve fiyatı bunların arasındadır. Mağazadaki "Satın alımları geri yükle", mağaza hesabınızın sahip olduğu tek seferlik ürünleri mağazaya yeniden sorar. Satın aldığınız hiçbir şey dağıtımı, botları veya bir elin sonucunu değiştirmez.
+iPhone ve iPad sürümünde uygulama içi satın alma yoktur: oradaki dükkânda yalnızca oynayarak kazandığınız lokum geçer.
+
+Android'de mağazadan bir şey satın alırsanız (lokum paketleri, başlangıç paketi, Reklamları kaldır veya bir görünüm seti) ödemeyi tamamen Google Play, kendi penceresinde ve kendi gizlilik politikasına göre yapar. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Oyun mağazadan yalnızca hangi ürünün alındığını öğrenir ve bir ürünün bir kez teslim edilmesi için işlem kimliğini cihazınızda saklar. Oyun istatistiklerine izin verdiyseniz ürünün adı ve fiyatı bunların arasındadır. Mağazadaki "Satın alımları geri yükle", mağaza hesabınızın sahip olduğu tek seferlik ürünleri mağazaya yeniden sorar. Satın aldığınız hiçbir şey dağıtımı, botları veya bir elin sonucunu değiştirmez.
 
 
 6. Verileri kimler alır
 
-AdMob'un, Firebase'in ve Android'de Google Play faturalandırmasının sağlayıcısı olarak Google Ireland Limited / Google LLC; iPhone ve iPad'de App Store'un ve oradaki satın almaların sağlayıcısı olarak Apple (Apple Distribution International Ltd. / Apple Inc.). Firebase için Google verileri bizim adımıza işler. Google verileri, Amerika Birleşik Devletleri dahil ülkeniz dışındaki sunucularda işleyebilir; bunun için AB-ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine dayanır. Verilerinizi satmayız ve başka kimseyle paylaşmayız.
+AdMob'un, Firebase'in ve Android'de Google Play faturalandırmasının sağlayıcısı olarak Google Ireland Limited / Google LLC; iPhone ve iPad'de App Store'un sağlayıcısı olarak Apple (Apple Distribution International Ltd. / Apple Inc.). Firebase için Google verileri bizim adımıza işler. Google verileri, Amerika Birleşik Devletleri dahil ülkeniz dışındaki sunucularda işleyebilir; bunun için AB-ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine dayanır. Verilerinizi satmayız ve başka kimseyle paylaşmayız.
 
 
 7. Saklama süresi
