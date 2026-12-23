@@ -1,5 +1,5 @@
 Chronoward – Privacy Policy
-Last updated: 29 November 2026
+Last updated: 24 December 2026
 
 Chronoward is a game by CodingTech Studio, Başakşehir / İstanbul, Türkiye. Contact: codingtechstudio@gmail.com
 
@@ -7,8 +7,9 @@ Chronoward is a game by CodingTech Studio, Başakşehir / İstanbul, Türkiye. C
 Your progress and settings (waves, cards, workshop levels, choices) are saved only on your device. We have no accounts and no server of our own.
 
 2. Ads (Google AdMob)
-The game is free and shows ads from Google AdMob: rewarded videos only when you choose to watch one (to repair the tower, get new card offers, double cogs) after your first days, a short ad between runs now and then, and after your first runs a small banner at the bottom of the menu screens (never during a run). Nobody who has bought anything sees ads between runs or the banner. AdMob uses your device's advertising ID, IP address (for a rough location), device and app information and ad interactions to show, limit and measure ads and to prevent fraud.
+The game is free and shows ads from Google AdMob: rewarded videos only when you choose to watch one (to repair the tower, get new card offers, double cogs) after your first days, a short ad between runs now and then, and after your first runs a small banner at the bottom of the menu screens (never during a run). On Android, nobody who has bought anything sees ads between runs or the banner. AdMob uses your device's advertising ID, IP address (for a rough location), device and app information and ad interactions to show, limit and measure ads and to prevent fraud.
 In the European Economic Area, the United Kingdom and Switzerland, Google's consent form asks you first. Elsewhere the game asks whether ads may be chosen for your interests. Without that permission, only non-personalised ads are requested. You can change your choice at any time in Settings → Ad choices, and you can reset or delete the advertising ID in your device settings.
+On iPhone and iPad, personalised ads also need Apple's tracking permission. Apple's question appears only after you have said yes to ads chosen for your interests, never at the first launch. If you don't allow it, the advertising identifier (IDFA) is not available and only non-personalised ads are requested; the game works the same. You can change this in the device's Settings → Privacy & Security → Tracking.
 Google's policy: https://policies.google.com/technologies/partner-sites
 
 3. Play statistics (Google Firebase Analytics)
@@ -18,7 +19,7 @@ Only if you allow it (after your first run, and in Settings → Play statistics)
 To fix errors, Crashlytics sends a report when the game crashes: device model, system version, app version and the technical details of the error, with a random installation ID. This runs from launch because the game cannot be kept working without it (legitimate interest). Reports are kept for 90 days.
 
 5. Purchases (Google Play)
-Purchases are optional and handled by Google Play; we never see your payment details. The game keeps only which products you own, on your device. Nothing random is sold.
+On Android, purchases are optional and handled by Google Play; we never see your payment details. The game keeps only which products you own, on your device. Nothing random is sold. The iPhone and iPad version has no in-app purchases.
 
 6. Children
 Chronoward is not directed at children under 13 and is not part of a children's programme. Ads are limited to content rated PG.
@@ -31,7 +32,7 @@ If this policy changes, the new version is published at the same address with a 
 
 
 Chronoward – Gizlilik Politikası
-Son güncelleme: 29 Kasım 2026
+Son güncelleme: 24 Aralık 2026
 
 Chronoward, CodingTech Studio'nun (Başakşehir / İstanbul, Türkiye) bir oyunudur. İletişim: codingtechstudio@gmail.com
 
@@ -39,8 +40,9 @@ Chronoward, CodingTech Studio'nun (Başakşehir / İstanbul, Türkiye) bir oyunu
 İlerlemen ve ayarların (dalgalar, kartlar, atölye seviyeleri, seçimlerin) yalnızca cihazında saklanır. Hesap sistemi ve kendi sunucumuz yoktur.
 
 2. Reklamlar (Google AdMob)
-Oyun ücretsizdir ve Google AdMob reklamları gösterir: ödüllü videolar yalnızca sen izlemeyi seçtiğinde (kuleyi onarmak, yeni kart teklifleri almak, dişlileri iki katına çıkarmak için), ilk günlerden sonra koşular arasında ara sıra kısa bir reklam ve ilk koşulardan sonra menü ekranlarının altında küçük bir banner (koşu sırasında hiçbir zaman). Herhangi bir satın alma yapan kişi koşular arasında reklam ya da banner görmez. AdMob, reklamları göstermek, sınırlamak, ölçmek ve dolandırıcılığı önlemek için cihazının reklam kimliğini, IP adresini (yaklaşık konum için), cihaz ve uygulama bilgilerini ve reklam etkileşimlerini kullanır.
+Oyun ücretsizdir ve Google AdMob reklamları gösterir: ödüllü videolar yalnızca sen izlemeyi seçtiğinde (kuleyi onarmak, yeni kart teklifleri almak, dişlileri iki katına çıkarmak için), ilk günlerden sonra koşular arasında ara sıra kısa bir reklam ve ilk koşulardan sonra menü ekranlarının altında küçük bir banner (koşu sırasında hiçbir zaman). Android'de herhangi bir satın alma yapan kişi koşular arasında reklam ya da banner görmez. AdMob, reklamları göstermek, sınırlamak, ölçmek ve dolandırıcılığı önlemek için cihazının reklam kimliğini, IP adresini (yaklaşık konum için), cihaz ve uygulama bilgilerini ve reklam etkileşimlerini kullanır.
 Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de önce Google'ın izin formu sorar. Diğer yerlerde oyun, reklamların ilgi alanlarına göre seçilip seçilemeyeceğini sorar. İzin vermezsen yalnızca kişiselleştirilmemiş reklamlar istenir. Seçimini Ayarlar → Reklam tercihleri'nden istediğin zaman değiştirebilir, reklam kimliğini cihaz ayarlarından sıfırlayabilir ya da silebilirsin.
+iPhone ve iPad'de kişiselleştirilmiş reklamlar için Apple'ın izleme izni de gerekir. Apple'ın sorusu yalnızca ilgi alanlarına göre reklama evet dedikten sonra çıkar, ilk açılışta hiçbir zaman. İzin vermezsen reklam tanımlayıcısı (IDFA) kullanılamaz ve yalnızca kişiselleştirilmemiş reklamlar istenir; oyun aynı şekilde çalışır. Bunu cihazın Ayarlar → Gizlilik ve Güvenlik → İzleme bölümünden değiştirebilirsin.
 Google'ın politikası: https://policies.google.com/technologies/partner-sites
 
 3. Oyun istatistikleri (Google Firebase Analytics)
@@ -50,7 +52,7 @@ Yalnızca izin verirsen (ilk koşundan sonra ve Ayarlar → Oyun istatistikleri'
 Hataları düzeltmek için oyun çöktüğünde Crashlytics bir rapor gönderir: cihaz modeli, sistem sürümü, uygulama sürümü ve hatanın teknik ayrıntıları, rastgele bir kurulum kimliğiyle. Oyunu çalışır tutmak için gerekli olduğundan açılıştan itibaren çalışır (meşru menfaat). Raporlar 90 gün saklanır.
 
 5. Satın almalar (Google Play)
-Satın almalar isteğe bağlıdır ve Google Play üzerinden yapılır; ödeme bilgilerini hiçbir zaman görmeyiz. Oyun yalnızca hangi ürünlere sahip olduğunu, cihazında saklar. Rastgele içerik satılmaz.
+Android'de satın almalar isteğe bağlıdır ve Google Play üzerinden yapılır; ödeme bilgilerini hiçbir zaman görmeyiz. Oyun yalnızca hangi ürünlere sahip olduğunu, cihazında saklar. Rastgele içerik satılmaz. iPhone ve iPad sürümünde uygulama içi satın alma yoktur.
 
 6. Çocuklar
 Chronoward 13 yaşından küçük çocuklara yönelik değildir ve bir çocuk programına dahil değildir. Reklamlar PG seviyesindeki içerikle sınırlıdır.
