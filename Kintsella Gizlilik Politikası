@@ -1,6 +1,6 @@
 Kintsella - Privacy Policy
 
-Last updated: 5 December 2026
+Last updated: 23 December 2026
 
 Kintsella is a calm mobile craft game about repairing broken objects, made by CodingTech Studio, Başakşehir / İstanbul, Türkiye ("we").
 Contact: codingtechstudio@gmail.com
@@ -10,7 +10,7 @@ Kintsella is made for adults. It is not directed to children and we do not knowi
 
 1. What stays on your device
 
-Your progress, repaired objects, shelves, gold dust, workshop decor, badges, settings and the record of your purchases are stored only on your device (in the game's save file and the device's app preferences). We have no account system and no server of our own, and the game uses no analytics service: it sends no play statistics or crash reports. Deleting the game deletes this data.
+Your progress, repaired objects, shelves, gold dust, workshop decor, badges, settings and the record of your purchases are stored only on your device (in the game's save file and the device's app preferences). We have no account system and no server of our own. Deleting the game deletes this data. What can leave your device is described in sections 2 to 5.
 
 
 2. Ads
@@ -26,34 +26,46 @@ On iPhone and iPad, Google can read your device's advertising identifier (IDFA) 
 How Google uses data from apps that use its services: https://policies.google.com/technologies/partner-sites
 
 
-3. Purchases
+3. Play statistics (Google Firebase Analytics)
 
-The shop offers "Remove ads", a "Starter pack", gold dust packs and two shelf packs (collections of twelve more objects). If you buy something, the payment is handled entirely by the store the game was installed from: Google Play on Android, Apple's App Store on iPhone and iPad, each in its own window and under its own privacy policy. We never see your card or payment details. The game only learns from the store which product was bought and keeps the transaction identifier on your device so that a product is delivered once. "Restore purchases" under "Settings" asks the store again which one-time products your store account owns.
+Only if you allow it, the game sends play statistics to Google Firebase Analytics: for example which object was repaired and whether it earned the fine work seal, which shelf was filled, which badge was earned, whether a video or an ad between objects was shown, and which shop product was bought. Firebase adds technical information: a random app instance ID, device model, system version, language, app version, session times and an approximate location (country and city) derived from your IP address. Your name, your contacts and your advertising identifier are not included. These statistics help us improve the game; they are never used for advertising, and all advertising uses are switched off for them.
+
+The game asks once, after you have finished a few objects, in its own window "Play statistics", with two equal answers: "Allow statistics" or "Don't allow". Until you allow it, nothing is sent, and the game is the same either way. You can turn the statistics on or off at any time with "Play statistics" in "Settings".
 
 
-4. Who receives data
+4. Crash reports (Google Firebase Crashlytics)
 
-Google Ireland Limited / Google LLC, as the provider of AdMob and of Google Play billing. On iPhone and iPad, purchases are handled by Apple (the App Store) under Apple's own privacy policy; the game sends Apple nothing beyond what the App Store needs to complete a purchase you start. Google may process data on servers outside your country, including the United States; it relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. We do not sell your data and we share it with no one else.
+So that we can find and fix errors, Google Firebase Crashlytics receives a report when the game crashes or runs into an error: device model, system version, app version, the technical details of the error, the names of the last steps in the game (for example "object_complete") and a random installation ID. To work out how many sessions end without a crash, it also receives a short technical note when a session of the game starts (session ID, installation ID, device model, system and app version). None of this contains your name or your advertising identifier. Crash reports work from the first launch, because we need them to keep the game running reliably (legitimate interest); they do not depend on your choice about play statistics.
+
+
+5. Purchases
+
+The shop offers "Remove ads", a "Starter pack", gold dust packs and two shelf packs (collections of twelve more objects). If you buy something, the payment is handled entirely by the store the game was installed from: Google Play on Android, Apple's App Store on iPhone and iPad, each in its own window and under its own privacy policy. We never see your card or payment details. The game only learns from the store which product was bought and keeps the transaction identifier on your device so that a product is delivered once. "Restore purchases" (at the bottom of the shop and under "Settings") asks the store again which one-time products your store account owns.
+
+
+6. Who receives data
+
+Google Ireland Limited / Google LLC, as the provider of AdMob, Firebase (play statistics and crash reports) and Google Play billing. On iPhone and iPad, purchases are handled by Apple (the App Store) under Apple's own privacy policy; the game sends Apple nothing beyond what the App Store needs to complete a purchase you start. Google may process data on servers outside your country, including the United States; it relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. We do not sell your data and we share it with no one else.
 
 "Privacy policy" under "Settings" opens this page in your browser; we send no data with it.
 
 
-5. How long data is kept
+7. How long data is kept
 
-Data on your device: until you delete the game or its data. Ad data is kept by Google under its own policies.
-
-
-6. Your rights
-
-Depending on where you live (for example under the GDPR, the UK GDPR or the Turkish Law No. 6698, KVKK), you have the right to ask what data is held about you, to have it corrected or deleted, to object to or restrict its use, to withdraw your consent at any time, and to complain to your data protection authority. We hold no personal data about you on our side; for ad data you can change your choice in the game and reset your advertising identifier, and you can write to codingtechstudio@gmail.com with any question. We answer within 30 days.
+Data on your device: until you delete the game or its data. Play statistics: 14 months. Crash reports: 90 days. Ad data is kept by Google under its own policies.
 
 
-7. Permissions
+8. Your rights
 
-Internet access and network state (ads, purchases), the advertising identifier (ads), billing (purchases through Google Play) and vibration (short feedback pulses you can switch off with "Vibration" in "Settings"). These are Android permissions. On iPhone and iPad the game asks for no permission when it starts; the only permission it may ask for is Apple's tracking permission, as described in section 2. Vibration on iPhone needs no permission. The game uses no camera, microphone, photos, location, contacts or notifications.
+Depending on where you live (for example under the GDPR, the UK GDPR or the Turkish Law No. 6698, KVKK), you have the right to ask what data is held about you, to have it corrected or deleted, to object to or restrict its use, to withdraw your consent at any time, and to complain to your data protection authority. We have no accounts and keep nothing that carries your name. To stop play statistics, turn off "Play statistics" in "Settings"; for ad data you can change your choice in the game and reset your advertising identifier. To have play statistics or crash reports that were already sent deleted, or with any question, you can write to codingtechstudio@gmail.com. We answer within 30 days.
 
 
-8. Changes
+9. Permissions
+
+Internet access and network state (ads, purchases, play statistics, crash reports), the advertising identifier (ads), billing (purchases through Google Play) and vibration (short feedback pulses you can switch off with "Vibration" in "Settings"). These are Android permissions. On iPhone and iPad the game asks for no permission when it starts; the only permission it may ask for is Apple's tracking permission, as described in section 2. Vibration on iPhone needs no permission. The game uses no camera, microphone, photos, location, contacts or notifications.
+
+
+10. Changes
 
 If this policy changes, the date at the top changes and the new text is published at the same address.
 
@@ -63,7 +75,7 @@ If this policy changes, the date at the top changes and the new text is publishe
 
 Kintsella - Gizlilik Politikası
 
-Son güncelleme: 5 Aralık 2026
+Son güncelleme: 23 Aralık 2026
 
 Kintsella, CodingTech Studio (Başakşehir / İstanbul, Türkiye) tarafından yapılan, kırık eşyaları onarmaya dayanan sakin bir mobil zanaat oyunudur ("biz").
 İletişim: codingtechstudio@gmail.com
@@ -73,7 +85,7 @@ Kintsella yetişkinler için yapılmıştır. Çocuklara yönelik değildir ve b
 
 1. Cihazınızda kalanlar
 
-İlerlemeniz, onardığınız eşyalar, raflarınız, altın tozunuz, atölye süsleriniz, rozetleriniz, ayarlarınız ve satın alımlarınızın kaydı yalnızca cihazınızda (oyunun kayıt dosyasında ve cihazın uygulama tercihlerinde) saklanır. Hesap sistemimiz ve kendi sunucumuz yoktur; oyun hiçbir analiz hizmeti kullanmaz, oyun istatistiği veya çökme raporu göndermez. Oyunu silmek bu verileri siler.
+İlerlemeniz, onardığınız eşyalar, raflarınız, altın tozunuz, atölye süsleriniz, rozetleriniz, ayarlarınız ve satın alımlarınızın kaydı yalnızca cihazınızda (oyunun kayıt dosyasında ve cihazın uygulama tercihlerinde) saklanır. Hesap sistemimiz ve kendi sunucumuz yoktur. Oyunu silmek bu verileri siler. Cihazınızdan çıkabilecek veriler 2 - 5. bölümlerde anlatılır.
 
 
 2. Reklamlar
@@ -89,33 +101,45 @@ Dükkândaki "Reklamları kaldır", eşyalar arasındaki reklamları ve banner'�
 Google'ın, hizmetlerini kullanan uygulamalardan gelen verileri nasıl kullandığı: https://policies.google.com/technologies/partner-sites
 
 
-3. Satın almalar
+3. Oyun istatistikleri (Google Firebase Analytics)
 
-Dükkânda "Reklamları kaldır", "Başlangıç paketi", altın tozu paketleri ve iki raf paketi (on iki eşyalık koleksiyonlar) bulunur. Bir şey satın alırsanız ödemeyi tamamen oyunun yüklendiği mağaza yapar: Android'de Google Play, iPhone ve iPad'de Apple'ın App Store'u; her biri kendi penceresinde ve kendi gizlilik politikasına göre. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Oyun mağazadan yalnızca hangi ürünün alındığını öğrenir ve bir ürünün bir kez teslim edilmesi için işlem kimliğini cihazınızda saklar. "Ayarlar" altındaki "Satın alımları geri yükle", mağaza hesabınızın sahip olduğu tek seferlik ürünleri mağazaya yeniden sorar.
+Oyun, yalnızca izin verirseniz Google Firebase Analytics'e oyun istatistikleri gönderir: örneğin hangi eşyanın onarıldığı ve ince işçilik mührü alıp almadığı, hangi rafın dolduğu, hangi rozetin kazanıldığı, bir videonun ya da eşyalar arasındaki bir reklamın gösterilip gösterilmediği ve dükkândan hangi ürünün alındığı. Firebase bunlara teknik bilgiler ekler: rastgele bir uygulama kimliği, cihaz modeli, sistem sürümü, dil, uygulama sürümü, oturum süreleri ve IP adresinizden çıkarılan yaklaşık konum (ülke ve şehir). Adınız, kişileriniz ve reklam kimliğiniz bunların içinde yer almaz. Bu istatistikler oyunu iyileştirmemize yardım eder; hiçbir zaman reklam için kullanılmaz ve reklamla ilgili tüm kullanımlar bunlar için kapalıdır.
+
+Oyun, birkaç eşyayı bitirmenizden sonra bir kez, "Oyun istatistikleri" başlıklı kendi penceresinde ve iki eşit cevapla sorar: "İstatistiklere izin ver" ya da "İzin verme". Siz izin verene kadar hiçbir şey gönderilmez; oyun iki durumda da aynıdır. İstatistikleri istediğiniz zaman "Ayarlar" içindeki "Oyun istatistikleri" ile açıp kapatabilirsiniz.
 
 
-4. Verileri kimler alır
+4. Çökme raporları (Google Firebase Crashlytics)
 
-AdMob'un ve Google Play faturalandırmasının sağlayıcısı olarak Google Ireland Limited / Google LLC. iPhone ve iPad'de satın almaları Apple (App Store) kendi gizlilik politikasına göre yürütür; oyun Apple'a, sizin başlattığınız bir satın almayı App Store'un tamamlaması için gerekenden başka bir şey göndermez. Google verileri, Amerika Birleşik Devletleri dahil ülkeniz dışındaki sunucularda işleyebilir; bunun için AB-ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine dayanır. Verilerinizi satmayız ve başka kimseyle paylaşmayız.
+Hataları bulup düzeltebilmemiz için, oyun çöktüğünde ya da bir hatayla karşılaştığında Google Firebase Crashlytics bir rapor alır: cihaz modeli, sistem sürümü, uygulama sürümü, hatanın teknik ayrıntıları, oyundaki son adımların adları (örneğin "object_complete") ve rastgele bir kurulum kimliği. Kaç oturumun çökmeden bittiğini hesaplamak için, oyunda bir oturum başladığında kısa bir teknik bildirim de alır (oturum kimliği, kurulum kimliği, cihaz modeli, sistem ve uygulama sürümü). Bunların hiçbirinde adınız ve reklam kimliğiniz yer almaz. Çökme raporları ilk açılıştan itibaren çalışır, çünkü oyunu güvenilir biçimde çalışır tutmak için bunlara ihtiyacımız vardır (meşru menfaat); oyun istatistikleri seçiminize bağlı değildir.
+
+
+5. Satın almalar
+
+Dükkânda "Reklamları kaldır", "Başlangıç paketi", altın tozu paketleri ve iki raf paketi (on iki eşyalık koleksiyonlar) bulunur. Bir şey satın alırsanız ödemeyi tamamen oyunun yüklendiği mağaza yapar: Android'de Google Play, iPhone ve iPad'de Apple'ın App Store'u; her biri kendi penceresinde ve kendi gizlilik politikasına göre. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Oyun mağazadan yalnızca hangi ürünün alındığını öğrenir ve bir ürünün bir kez teslim edilmesi için işlem kimliğini cihazınızda saklar. "Satın alımları geri yükle" (dükkânın en altında ve "Ayarlar" içinde), mağaza hesabınızın sahip olduğu tek seferlik ürünleri mağazaya yeniden sorar.
+
+
+6. Verileri kimler alır
+
+AdMob'un, Firebase'in (oyun istatistikleri ve çökme raporları) ve Google Play faturalandırmasının sağlayıcısı olarak Google Ireland Limited / Google LLC. iPhone ve iPad'de satın almaları Apple (App Store) kendi gizlilik politikasına göre yürütür; oyun Apple'a, sizin başlattığınız bir satın almayı App Store'un tamamlaması için gerekenden başka bir şey göndermez. Google verileri, Amerika Birleşik Devletleri dahil ülkeniz dışındaki sunucularda işleyebilir; bunun için AB-ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine dayanır. Verilerinizi satmayız ve başka kimseyle paylaşmayız.
 
 "Ayarlar" altındaki "Gizlilik politikası" bu sayfayı tarayıcınızda açar; bununla bizden veri gitmez.
 
 
-5. Saklama süresi
+7. Saklama süresi
 
-Cihazınızdaki veriler: oyunu veya verilerini silene kadar. Reklam verileri Google tarafından kendi politikalarına göre saklanır.
-
-
-6. Haklarınız
-
-Yaşadığınız yere göre (örneğin GDPR, Birleşik Krallık GDPR'ı veya 6698 sayılı Kişisel Verilerin Korunması Kanunu, KVKK) hakkınızda hangi verilerin tutulduğunu sorma, düzeltilmesini veya silinmesini isteme, işlenmesine itiraz etme veya kısıtlanmasını isteme, rızanızı istediğiniz zaman geri alma ve veri koruma kurumuna şikâyet etme haklarınız vardır. Bizim tarafımızda hakkınızda kişisel veri tutulmaz; reklam verileri için oyundaki seçiminizi değiştirebilir ve reklam kimliğinizi sıfırlayabilirsiniz. Her soru için codingtechstudio@gmail.com adresine yazabilirsiniz. 30 gün içinde yanıt veririz.
+Cihazınızdaki veriler: oyunu veya verilerini silene kadar. Oyun istatistikleri: 14 ay. Çökme raporları: 90 gün. Reklam verileri Google tarafından kendi politikalarına göre saklanır.
 
 
-7. İzinler
+8. Haklarınız
 
-İnternet erişimi ve ağ durumu (reklamlar, satın almalar), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın almalar) ve titreşim ("Ayarlar" içindeki "Titreşim" ile kapatabileceğiniz kısa geri bildirim titreşimleri). Bunlar Android izinleridir. iPhone ve iPad'de oyun açılırken hiçbir izin istemez; isteyebileceği tek izin, 2. bölümde anlatılan Apple izleme iznidir. iPhone'da titreşim için izin gerekmez. Oyun kamera, mikrofon, fotoğraflar, konum, kişiler veya bildirim kullanmaz.
+Yaşadığınız yere göre (örneğin GDPR, Birleşik Krallık GDPR'ı veya 6698 sayılı Kişisel Verilerin Korunması Kanunu, KVKK) hakkınızda hangi verilerin tutulduğunu sorma, düzeltilmesini veya silinmesini isteme, işlenmesine itiraz etme veya kısıtlanmasını isteme, rızanızı istediğiniz zaman geri alma ve veri koruma kurumuna şikâyet etme haklarınız vardır. Hesap yoktur ve adınızı taşıyan hiçbir veri tutmayız. Oyun istatistiklerini durdurmak için "Ayarlar" içindeki "Oyun istatistikleri"ni kapatın; reklam verileri için oyundaki seçiminizi değiştirebilir ve reklam kimliğinizi sıfırlayabilirsiniz. Gönderilmiş oyun istatistiklerinin ya da çökme raporlarının silinmesi ve her soru için codingtechstudio@gmail.com adresine yazabilirsiniz. 30 gün içinde yanıt veririz.
 
 
-8. Değişiklikler
+9. İzinler
+
+İnternet erişimi ve ağ durumu (reklamlar, satın almalar, oyun istatistikleri, çökme raporları), reklam kimliği (reklamlar), faturalandırma (Google Play üzerinden satın almalar) ve titreşim ("Ayarlar" içindeki "Titreşim" ile kapatabileceğiniz kısa geri bildirim titreşimleri). Bunlar Android izinleridir. iPhone ve iPad'de oyun açılırken hiçbir izin istemez; isteyebileceği tek izin, 2. bölümde anlatılan Apple izleme iznidir. iPhone'da titreşim için izin gerekmez. Oyun kamera, mikrofon, fotoğraflar, konum, kişiler veya bildirim kullanmaz.
+
+
+10. Değişiklikler
 
 Bu politika değişirse en üstteki tarih değişir ve yeni metin aynı adreste yayımlanır.
